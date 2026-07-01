@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Rus tili mashqlari — kunlik daftar</title>
+<meta name="theme-color" content="#1F3A2E">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rus tili">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231F3A2E'/%3E%3Ctext x='50' y='64' font-size='50' text-anchor='middle' fill='%23F6F1E7' font-family='Georgia'%3E%D0%A0%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231F3A2E'/%3E%3Ctext x='50' y='64' font-size='50' text-anchor='middle' fill='%23F6F1E7' font-family='Georgia'%3E%D0%A0%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F6F1E7; --panel:#FFFDF8; --line:#E3D8BF; --ink:#2B2420;
+    --muted:#8A7B5C; --accent:#1F3A2E; --ru:#B0563B; --en:#3B6FB0; --soft:#7A9E85;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  .sans{ font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  .tag{ font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; font-size:11px; letter-spacing:.06em; text-transform:uppercase; font-weight:700; }
+  header{
+    background:var(--accent); color:var(--bg); padding:32px 20px 40px;
+  }
+  header .inner{ max-width:860px; margin:0 auto; }
+  header .eyebrow{ display:flex; align-items:center; gap:8px; opacity:.85; font-size:13px; letter-spacing:.08em; text-transform:uppercase; }
+  header h1{ font-size:30px; margin:10px 0 6px; line-height:1.2; }
+  header p{ opacity:.85; font-size:15px; max-width:560px; line-height:1.5; margin:0; }
+
+  .controls{
+    max-width:860px; margin:-22px auto 0; padding:0 20px;
+  }
+  .card{
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    box-shadow:0 8px 24px rgba(31,58,46,.08);
+  }
+  .controls .card{ padding:18px 20px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  select, button{
+    font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    font-size:14px; border-radius:9px; border:1.5px solid var(--line);
+    padding:9px 12px; background:#fff; color:var(--ink);
+  }
+  button.primary{
+    background:var(--accent); color:var(--bg); border:none; font-weight:700;
+    cursor:pointer; padding:11px 18px; display:flex; align-items:center; gap:8px;
+  }
+  button.primary:hover{ filter:brightness(1.08); }
+  .day-badge{
+    font-size:13px; color:var(--muted); font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  }
+
+  .content{ max-width:860px; margin:0 auto; padding:26px 20px 60px; }
+  h2.title{ font-size:24px; margin:0 0 4px; }
+  .meta{ color:var(--muted); font-size:13px; margin-bottom:22px; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif;}
+
+  .section-head{ display:flex; align-items:center; gap:8px; margin:28px 0 12px; }
+  .section-head h3{ font-size:15px; letter-spacing:.02em; color:var(--accent); margin:0; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+  .word-card{ border:1px solid var(--line); background:var(--panel); border-radius:10px; margin-bottom:10px; overflow:hidden; }
+  .word-head{ padding:12px 14px; display:flex; align-items:baseline; gap:10px; }
+  .word-head .idx{ color:var(--soft); min-width:22px; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif; font-weight:700; font-size:11px; }
+  .word-head .uz{ font-size:17px; font-weight:700; }
+  .lang-row{ display:flex; justify-content:space-between; align-items:center; padding:10px 14px; cursor:pointer; border-top:1px dashed var(--line); }
+  .lang-row:hover{ background:#FBF6E9; }
+  .lang-row .lab{ font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif; font-size:11px; letter-spacing:.06em; text-transform:uppercase; font-weight:700; }
+  .lang-row .val{ font-size:15px; }
+  .val.hidden{ color:#C9BC9E; }
+  .ex{ padding:0 14px 10px 46px; font-size:13px; color:var(--muted); font-style:italic; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif;}
+  .ex.uzex{ border-top:1px dashed var(--line); padding-top:8px; }
+
+  .story-box{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px 22px; }
+  .story-box h4{ font-size:19px; margin:0 0 14px; }
+  .para{ margin-bottom:16px; }
+  .para p.ru{ font-size:16px; line-height:1.7; margin:0; }
+  .para p.uz{ font-size:13.5px; line-height:1.6; color:var(--muted); margin:4px 0 0; font-style:italic; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif;}
+
+  ol.questions{ padding-left:20px; display:grid; gap:8px; }
+  ol.questions li{ font-size:15px; line-height:1.6; }
+
+  .bonus{ margin-top:40px; }
+  .bonus .card{ padding:20px; }
+  .bonus table{ width:100%; border-collapse:collapse; font-size:14px; margin:12px 0 18px; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif;}
+  .bonus th, .bonus td{ border:1px solid var(--line); padding:8px 10px; text-align:left; }
+  .bonus th{ background:#FBF6E9; }
+  .excs{ display:grid; gap:6px; font-size:15px; }
+  .excs .exline{ display:flex; gap:8px; }
+  .excs .exnum{ color:var(--soft); font-weight:700; min-width:22px; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif; font-size:13px;}
+
+  footer{ text-align:center; padding:20px; color:var(--muted); font-size:12px; font-family:-apple-system, Segoe UI, Roboto, Arial, sans-serif;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <div class="eyebrow">📘 UZ — RU — EN kunlik daftar</div>
+    <h1>Rus tili: so'zlar va rasskaz</h1>
+    <p>Har kuni (yoki tugmani bosganingizda) yangi mavzu, yangi so'zlar va yangi hikoya. Internetsiz ham to'liq ishlaydi — faylni saqlab qo'ying va istagan vaqtda oching.</p>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="card">
+    <div>
+      <label class="tag" style="color:#7A6A46;">Mavzuni tanlang</label><br>
+      <select id="themeSelect" style="margin-top:6px;"></select>
+    </div>
+    <div style="display:flex; align-items:center; gap:12px;">
+      <span class="day-badge" id="dayBadge"></span>
+      <button class="primary" id="newBtn">🔄 Boshqa mashq</button>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <h2 class="title" id="lessonTitle"></h2>
+  <div class="meta" id="lessonMeta"></div>
+
+  <div class="section-head"><h3>📚 YANGI SO'ZLAR</h3></div>
+  <div id="wordsList"></div>
+
+  <div class="section-head"><h3>📖 RASSKAZ (RUS TILIDA) VA TARJIMASI</h3></div>
+  <div class="story-box">
+    <h4 id="storyTitle"></h4>
+    <div id="storyParas"></div>
+  </div>
+
+  <div class="section-head"><h3>❓ MATN BO'YICHA SAVOLLAR</h3></div>
+  <ol class="questions" id="questionsList"></ol>
+
+  <div class="bonus">
+    <div class="section-head"><h3>✏️ QO'SHIMCHA: KELISHIKLAR BO'YICHA MASHQ</h3></div>
+    <div class="card">
+      <p class="sans" style="font-size:14px; color:var(--muted); margin-top:0;">Qavs ichidagi so'zni kerakli kelishik shakliga o'zgartiring.</p>
+      <table>
+        <tr><th>Kelishik</th><th>Savol</th><th>Misol</th><th>Qo'shimcha</th></tr>
+        <tr><td>Именительный</td><td>Кто? Что?</td><td>студент</td><td>—</td></tr>
+        <tr><td>Родительный</td><td>Кого? Чего?</td><td>студента</td><td>а/я</td></tr>
+        <tr><td>Дательный</td><td>Кому? Чему?</td><td>студенту</td><td>у/ю</td></tr>
+        <tr><td>Винительный</td><td>Кого? Что?</td><td>студента</td><td>а/я</td></tr>
+        <tr><td>Творительный</td><td>Кем? Чем?</td><td>студентом</td><td>ом/ем</td></tr>
+        <tr><td>Предложный</td><td>О ком? О чём?</td><td>о студенте</td><td>е</td></tr>
+      </table>
+      <div class="excs" id="excList"></div>
+    </div>
+  </div>
+</div>
+
+<footer>Har kuni ochib, "Boshqa mashq" tugmasini bosib yangi mavzuga o'tishingiz mumkin.</footer>
+
+<script>
+const THEMES = {
+  ish: {
+    title: "Ish va martaba",
+    words: [
+      ["imkoniyat","возможность","opportunity","Bu yaxshi imkoniyat.","Это хорошая возможность.","This is a good opportunity."],
+      ["tadbir","мероприятие","event","Bugun tadbir bor.","Сегодня будет мероприятие.","There is an event today."],
+      ["suhbat","собеседование","interview","Ertaga suhbatim bor.","Завтра у меня собеседование.","I have an interview tomorrow."],
+      ["tajriba","опыт","experience","Menda katta tajriba bor.","У меня большой опыт.","I have a lot of experience."],
+      ["sabr","терпение","patience","Sabr muhim fazilat.","Терпение — важное качество.","Patience is an important quality."],
+      ["ishonch","уверенность","confidence","Unda ishonch bor.","У него есть уверенность.","He has confidence."],
+      ["rivojlanmoq","развиваться","to develop","Men rivojlanmoqchiman.","Я хочу развиваться.","I want to develop."],
+      ["tadqiq qilmoq","исследовать","to research","Yangi mavzuni tadqiq qildim.","Я исследовал новую тему.","I researched a new topic."],
+      ["erishmoq","достигать","to achieve","Maqsadga erishdim.","Я достиг цели.","I achieved the goal."],
+      ["yengib o'tmoq","преодолевать","to overcome","To'siqni yengib o'tdim.","Я преодолел препятствие.","I overcame the obstacle."],
+      ["ilhomlantirmoq","вдохновлять","to inspire","U meni ilhomlantiradi.","Он меня вдохновляет.","He inspires me."],
+      ["muhokama qilmoq","обсуждать","to discuss","Rejani muhokama qildik.","Мы обсудили план.","We discussed the plan."],
+      ["yutuq","достижение","achievement","Bu katta yutuq.","Это большое достижение.","This is a great achievement."],
+      ["mas'uliyat","ответственность","responsibility","U mas'uliyatli inson.","Он ответственный человек.","He is a responsible person."],
+      ["mustaqillik","самостоятельность","independence","Mustaqillik muhim.","Самостоятельность важна.","Independence is important."],
+      ["hurmat","уважение","respect","Hurmat muhim qadriyat.","Уважение — важная ценность.","Respect is an important value."],
+      ["taassurot","впечатление","impression","Yaxshi taassurot qoldirdim.","Я оставил хорошее впечатление.","I left a good impression."],
+      ["qaror","решение","decision","Qaror qabul qildim.","Я принял решение.","I made a decision."],
+      ["muvaffaqiyat","успех","success","Bu mening muvaffaqiyatim.","Это мой успех.","This is my success."],
+      ["rivojlanish","развитие","development","Doimiy rivojlanish kerak.","Нужно постоянное развитие.","Constant development is needed."]
+    ],
+    story: {
+      title: "Моя первая работа",
+      pairsRu: [
+        "Недавно у меня появилась возможность принять участие в интересном мероприятии. Сначала я немного волновался, потому что это было важное собеседование для новой работы. Однако благодаря своему опыту, терпению и уверенности я решил не отказываться от этого шанса.",
+        "Я начал активно развиваться, читать книги и исследовать новые темы. Каждый день я старался достигать небольших целей. Иногда было трудно преодолевать препятствия, но меня вдохновляли истории успешных людей.",
+        "Перед собеседованием я заранее подготовился и внимательно изучил информацию о компании. Во время встречи мы обсуждали мои профессиональные навыки, прошлые достижения и планы на будущее. Руководитель отметил мою ответственность, самостоятельность и уважение к коллегам.",
+        "После встречи у меня осталось хорошее впечатление. Через несколько дней мне сообщили положительное решение. Это был мой первый серьёзный успех.",
+        "Сейчас я продолжаю работать над собой. Я понимаю, что для дальнейшего развития нужно постоянно учиться, получать новые знания и не бояться трудностей. Благодаря этому у человека появляются новые возможности, а хорошие привычки помогают добиваться высоких результатов."
+      ],
+      pairsUz: [
+        "Yaqinda menda qiziqarli bir tadbirda ishtirok etish imkoniyati paydo bo'ldi. Avvaliga biroz hayajonlandim, chunki bu yangi ish uchun muhim suhbat edi. Ammo o'z tajribam, sabr-toqatim va o'ziga ishonchim tufayli bu imkoniyatdan voz kechmaslikka qaror qildim.",
+        "Men faol rivojlana boshladim, kitoblar o'qidim va yangi mavzularni tadqiq qildim. Har kuni kichik maqsadlarga erishishga harakat qildim. Ba'zan to'siqlarni yengib o'tish qiyin bo'lardi, lekin muvaffaqiyatli odamlarning hikoyalari meni ilhomlantirardi.",
+        "Suhbatdan oldin men oldindan tayyorlanib, kompaniya haqidagi ma'lumotni diqqat bilan o'rgandim. Uchrashuv davomida biz mening kasbiy ko'nikmalarim, oldingi yutuqlarim va kelajakdagi rejalarim haqida muhokama qildik. Rahbar mening mas'uliyatliligim, mustaqilligim va hamkasblarga hurmatimni ta'kidladi.",
+        "Uchrashuvdan so'ng menda yaxshi taassurot qoldi. Bir necha kundan so'ng menga ijobiy qaror haqida xabar berishdi. Bu mening birinchi jiddiy muvaffaqiyatim edi.",
+        "Hozir men o'zim ustimda ishlashda davom etyapman. Men tushunamanki, keyingi rivojlanish uchun doimiy o'rganish, yangi bilimlar olish va qiyinchiliklardan qo'rqmaslik kerak. Shu tufayli insonda yangi imkoniyatlar paydo bo'ladi, yaxshi odatlar esa yuqori natijalarga erishishga yordam beradi."
+      ]
+    },
+    questions: [
+      "В каком мероприятии участвовал герой?",
+      "Почему он волновался?",
+      "Что помогло ему подготовиться?",
+      "Какие качества отметил руководитель?",
+      "Какое решение приняла компания?",
+      "Что герой считает важным для развития?"
+    ]
+  },
+
+  sayohat: {
+    title: "Sayohat",
+    words: [
+      ["sayohat qilmoq","путешествовать","to travel","Men sayohat qilishni yaxshi ko'raman.","Я люблю путешествовать.","I love to travel."],
+      ["rejalashtirmoq","планировать","to plan","Marshrutni rejalashtirdim.","Я спланировал маршрут.","I planned the route."],
+      ["tayyorgarlik ko'rmoq","готовиться","to prepare","Sayohatga tayyorgarlik ko'rdim.","Я готовился к поездке.","I prepared for the trip."],
+      ["tanishmoq","знакомиться","to get acquainted","Mahalliy aholi bilan tanishdim.","Я познакомился с местными жителями.","I got acquainted with the locals."],
+      ["moslashmoq","адаптироваться","to adapt","Yangi sharoitga moslashdim.","Я адаптировался к новым условиям.","I adapted to new conditions."],
+      ["kutilmagan holat","неожиданная ситуация","unexpected situation","Kutilmagan holat yuz berdi.","Произошла неожиданная ситуация.","An unexpected situation occurred."],
+      ["qiziqish","интерес","interest","Menda katta qiziqish bor.","У меня большой интерес.","I have great interest."],
+      ["xotira","воспоминание","memory","Bu yaxshi xotira.","Это хорошее воспоминание.","This is a good memory."],
+      ["byudjet","бюджет","budget","Byudjetni hisobladim.","Я рассчитал бюджет.","I calculated the budget."],
+      ["marshrut","маршрут","route","Marshrutni tanladim.","Я выбрал маршрут.","I chose the route."],
+      ["madaniyat","культура","culture","Mamlakat madaniyatini o'rgandim.","Я изучил культуру страны.","I studied the country's culture."],
+      ["an'ana","традиция","tradition","Mahalliy an'analar qiziq.","Местные традиции интересны.","Local traditions are interesting."],
+      ["mahalliy taom","местная кухня","local cuisine","Mahalliy taomni tatib ko'rdim.","Я попробовал местную кухню.","I tried the local cuisine."],
+      ["sarguzasht","приключение","adventure","Bu haqiqiy sarguzasht edi.","Это было настоящее приключение.","This was a real adventure."],
+      ["mustaqil sayohat","самостоятельное путешествие","independent travel","Mustaqil sayohat ko'p narsaga o'rgatadi.","Самостоятельное путешествие многому учит.","Independent travel teaches a lot."]
+    ],
+    story: {
+      title: "Путешествие мечты",
+      pairsRu: [
+        "Каждый год я стараюсь путешествовать хотя бы один раз, потому что новые места вызывают у меня большой интерес. В этом году я решил самостоятельно спланировать маршрут по нескольким городам.",
+        "Сначала я долго готовился: изучал культуру страны, читал про местные традиции и рассчитывал бюджет поездки. Мне было важно не выходить за его рамки.",
+        "В дороге случались неожиданные ситуации, например, задержка рейса в аэропорту. Однако я быстро научился адаптироваться к новым условиям и не терять хорошего настроения.",
+        "Мне нравилось знакомиться с местными жителями и пробовать местную кухню. Каждое такое знакомство превращалось в маленькое приключение и оставалось в памяти надолго.",
+        "После поездки у меня осталось много ярких воспоминаний. Я понял, что самостоятельное путешествие учит гораздо большему, чем любая книга."
+      ],
+      pairsUz: [
+        "Har yili kamida bir marta sayohat qilishga harakat qilaman, chunki yangi joylar menda katta qiziqish uyg'otadi. Bu yil men bir necha shahar bo'ylab marshrutni mustaqil ravishda rejalashtirishga qaror qildim.",
+        "Avvaliga uzoq tayyorgarlik ko'rdim: mamlakat madaniyatini o'rgandim, mahalliy an'analar haqida o'qidim va sayohat byudjetini hisobladim. Undan chetga chiqmaslik men uchun muhim edi.",
+        "Yo'lda kutilmagan holatlar ham bo'lib turdi, masalan, aeroportda parvozning kechikishi. Ammo men yangi sharoitlarga tezda moslashishni va kayfiyatni yo'qotmaslikni o'rgandim.",
+        "Menga mahalliy aholi bilan tanishish va mahalliy taomlarni tatib ko'rish yoqardi. Har bir bunday tanishuv kichik sarguzashtga aylanib, uzoq vaqt xotirada qolardi.",
+        "Sayohatdan so'ng menda ko'plab yorqin xotiralar qoldi. Men tushundimki, mustaqil sayohat har qanday kitobdan ko'ra ko'proq narsaga o'rgatadi."
+      ]
+    },
+    questions: [
+      "Почему автор решил путешествовать самостоятельно в этом году?",
+      "Как он готовился к поездке?",
+      "Какая неожиданная ситуация произошла в дороге?",
+      "Что автору нравилось делать во время путешествия?",
+      "Чему, по мнению автора, учит самостоятельное путешествие?"
+    ]
+  },
+
+  oila: {
+    title: "Oila va munosabatlar",
+    words: [
+      ["g'amxo'rlik qilmoq","заботиться","to take care","Oilamga g'amxo'rlik qilaman.","Я забочусь о семье.","I take care of my family."],
+      ["tushunmoq","понимать","to understand","Men uni tushunaman.","Я его понимаю.","I understand him."],
+      ["yordam bermoq","помогать","to help","Doim yordam beraman.","Я всегда помогаю.","I always help."],
+      ["munosabat","отношения","relationship","Munosabatimiz yaxshi.","У нас хорошие отношения.","We have a good relationship."],
+      ["ishonch","доверие","trust","Ishonch muhim.","Доверие важно.","Trust is important."],
+      ["kelishmovchilik","разногласие","disagreement","Kelishmovchilik yuzaga keldi.","Возникло разногласие.","A disagreement arose."],
+      ["murosaga kelmoq","договориться","to come to an agreement","Biz murosaga keldik.","Мы договорились.","We came to an agreement."],
+      ["mehr","нежность","affection","Onamning mehri katta.","У мамы большая нежность.","Mother's affection is great."],
+      ["minnatdorchilik","благодарность","gratitude","Minnatdorchilik bildirdim.","Я выразил благодарность.","I expressed gratitude."],
+      ["qadrlamoq","ценить","to value","Vaqtni qadrlayman.","Я ценю время.","I value time."],
+      ["vaqt ajratmoq","уделять время","to devote time","Oilamga vaqt ajrataman.","Я уделяю время семье.","I devote time to my family."],
+      ["an'ana","традиция","tradition","Bizda yaxshi an'ana bor.","У нас хорошая традиция.","We have a good tradition."],
+      ["avlod","поколение","generation","Bu avloddan-avlodga o'tadi.","Это передаётся из поколения в поколение.","This is passed from generation to generation."],
+      ["tarbiya","воспитание","upbringing","Yaxshi tarbiya oldim.","Я получил хорошее воспитание.","I received a good upbringing."],
+      ["qo'llab-quvvatlamoq","поддерживать","to support","Meni qo'llab-quvvatlashadi.","Меня поддерживают.","They support me."]
+    ],
+    story: {
+      title: "Семейные ценности",
+      pairsRu: [
+        "В нашей семье принято заботиться друг о друге и уделять время близким, несмотря на занятость. Для меня это одна из самых важных традиций.",
+        "Иногда между членами семьи возникают разногласия, но мы стараемся договориться, а не спорить долго. Взаимное понимание помогает быстро найти решение.",
+        "Родители всегда поддерживали меня и объясняли, что доверие в отношениях важнее всего. Их воспитание сформировало мои главные ценности.",
+        "Я стараюсь ценить каждую минуту, проведённую с семьёй, и выражать благодарность за помощь и нежность, которую они мне дарят.",
+        "Я уверен, что именно семейные традиции передаются из поколения в поколение и делают отношения между людьми крепче."
+      ],
+      pairsUz: [
+        "Bizning oilamizda band bo'lishimizga qaramay, bir-birimizga g'amxo'rlik qilish va yaqinlarga vaqt ajratish odat tusiga kirgan. Men uchun bu eng muhim an'analardan biri.",
+        "Ba'zan oila a'zolari o'rtasida kelishmovchiliklar yuzaga keladi, lekin biz uzoq bahslashish o'rniga murosaga kelishga harakat qilamiz. O'zaro tushunish yechimni tezda topishga yordam beradi.",
+        "Ota-onam doimo meni qo'llab-quvvatlashgan va munosabatlarda ishonch eng muhim narsa ekanligini tushuntirishgan. Ularning tarbiyasi mening asosiy qadriyatlarimni shakllantirdi.",
+        "Men oila bilan o'tkazgan har bir daqiqani qadrlashga va ular menga bergan yordam hamda mehr uchun minnatdorchilik bildirishga harakat qilaman.",
+        "Ishonchim komilki, aynan oilaviy an'analar avloddan-avlodga o'tib, odamlar orasidagi munosabatlarni yanada mustahkam qiladi."
+      ]
+    },
+    questions: [
+      "Ushbu oilada qanday an'ana muhim hisoblanadi?",
+      "Oila a'zolari o'rtasidagi kelishmovchiliklarni qanday hal qilishadi?",
+      "Ota-ona qaysi qadriyatni eng muhim deb tushuntirishgan?",
+      "Muallif oilasiga nisbatan qanday munosabatda bo'lishga harakat qiladi?",
+      "Muallifning fikricha, oilaviy an'analar nima uchun muhim?"
+    ]
+  },
+
+  soglik: {
+    title: "Sog'liq va turmush tarzi",
+    words: [
+      ["sog'lom turmush tarzi","здоровый образ жизни","healthy lifestyle","Sog'lom turmush tarzini yurityapman.","Я веду здоровый образ жизни.","I lead a healthy lifestyle."],
+      ["mashq qilmoq","тренироваться","to exercise","Har kuni mashq qilaman.","Я тренируюсь каждый день.","I exercise every day."],
+      ["dam olmoq","отдыхать","to rest","Yetarlicha dam olishim kerak.","Мне нужно достаточно отдыхать.","I need to rest enough."],
+      ["ovqatlanish tartibi","режим питания","eating routine","Ovqatlanish tartibimni o'zgartirdim.","Я изменил режим питания.","I changed my eating routine."],
+      ["stress","стресс","stress","Stressni kamaytirdim.","Я уменьшил стресс.","I reduced stress."],
+      ["charchoq","усталость","fatigue","Charchoqni his qildim.","Я почувствовал усталость.","I felt fatigue."],
+      ["uyqu","сон","sleep","Uyqu muhim.","Сон важен.","Sleep is important."],
+      ["tibbiy ko'rik","медицинский осмотр","medical checkup","Tibbiy ko'rikdan o'tdim.","Я прошёл медицинский осмотр.","I had a medical checkup."],
+      ["immunitet","иммунитет","immunity","Immunitetim susaydi.","Мой иммунитет ослаб.","My immunity weakened."],
+      ["tavsiya","рекомендация","recommendation","Shifokor tavsiya berdi.","Врач дал рекомендацию.","The doctor gave a recommendation."],
+      ["odat","привычка","habit","Yangi odat hosil qildim.","Я выработал новую привычку.","I formed a new habit."],
+      ["nazorat qilmoq","контролировать","to control","Ovqatlanishni nazorat qilaman.","Я контролирую питание.","I control my eating."],
+      ["muvozanat","баланс","balance","Muvozanat topdim.","Я нашёл баланс.","I found balance."],
+      ["energiya","энергия","energy","Energiyam ko'paydi.","У меня стало больше энергии.","I have more energy."],
+      ["sabr","терпение","patience","Sabr natija beradi.","Терпение приносит результат.","Patience brings results."]
+    ],
+    story: {
+      title: "Путь к здоровью",
+      pairsRu: [
+        "В прошлом году я решил вести более здоровый образ жизни, потому что часто чувствовал усталость и стресс на работе. Первым шагом стало изменение режима питания.",
+        "Я начал тренироваться три раза в неделю и стараюсь контролировать количество сна. Врач порекомендовал мне спать не менее семи часов, чтобы восстанавливать энергию.",
+        "Регулярный медицинский осмотр помог мне понять, что мой иммунитет ослаблен из-за постоянного стресса. После этого я стал больше отдыхать и меньше нервничать.",
+        "Постепенно у меня появилась привычка соблюдать баланс между работой и отдыхом. Это оказалось непросто, но терпение и дисциплина принесли результат.",
+        "Сейчас я чувствую себя намного лучше и понимаю, что здоровый образ жизни требует постоянного внимания, а не разового усилия."
+      ],
+      pairsUz: [
+        "O'tgan yili sog'lomroq turmush tarzini yuritishga qaror qildim, chunki ishda tez-tez charchoq va stressni his qilardim. Birinchi qadam ovqatlanish tartibini o'zgartirish bo'ldi.",
+        "Men haftasiga uch marta mashq qila boshladim va uyqu miqdorini nazorat qilishga harakat qilaman. Shifokor energiyani tiklash uchun kamida yetti soat uxlashni tavsiya qildi.",
+        "Muntazam tibbiy ko'rik menga doimiy stress tufayli immunitetim susayganini tushunishga yordam berdi. Shundan so'ng men ko'proq dam olib, kamroq asabiylasha boshladim.",
+        "Asta-sekin menda ish va dam olish o'rtasida muvozanat saqlash odati paydo bo'ldi. Bu oson bo'lmadi, lekin sabr va intizom natija berdi.",
+        "Hozir o'zimni ancha yaxshi his qilyapman va tushunamanki, sog'lom turmush tarzi bir martalik harakatni emas, balki doimiy e'tiborni talab qiladi."
+      ]
+    },
+    questions: [
+      "Muallif nima sababdan sog'lom turmush tarzini yuritishga qaror qildi? (rus tilida javob bering)",
+      "Почему автор решил вести здоровый образ жизни?",
+      "Что помогло ему понять о состоянии иммунитета?",
+      "Какую привычку он выработал?",
+      "Что, по его мнению, нужно для здорового образа жизни?"
+    ]
+  },
+
+  talim: {
+    title: "Ta'lim",
+    words: [
+      ["bilim olmoq","приобретать знания","to acquire knowledge","Yangi bilim oldim.","Я приобрёл новые знания.","I acquired new knowledge."],
+      ["o'rganmoq","изучать","to study","Rus tilini o'rganaman.","Я изучаю русский язык.","I study Russian."],
+      ["ko'nikma","навык","skill","Yangi ko'nikma egalladim.","Я приобрёл новый навык.","I gained a new skill."],
+      ["imtihon","экзамен","exam","Imtihonga tayyorlandim.","Я готовился к экзамену.","I prepared for the exam."],
+      ["baholamoq","оценивать","to evaluate","O'qituvchi bilimni baholaydi.","Преподаватель оценивает знания.","The teacher evaluates knowledge."],
+      ["mustaqil ish","самостоятельная работа","independent work","Mustaqil ish bajardim.","Я выполнил самостоятельную работу.","I did independent work."],
+      ["qiyinchilik","трудность","difficulty","Qiyinchilikka duch keldim.","Я столкнулся с трудностью.","I encountered a difficulty."],
+      ["maqsad qo'ymoq","ставить цель","to set a goal","Aniq maqsad qo'ydim.","Я поставил чёткую цель.","I set a clear goal."],
+      ["rivojlanish","развитие","development","Doimiy rivojlanish kerak.","Нужно постоянное развитие.","Constant development is needed."],
+      ["o'qituvchi","преподаватель","teacher","O'qituvchim yordam berdi.","Мой преподаватель помог.","My teacher helped."],
+      ["dars tayyorlamoq","готовиться к уроку","to prepare for a lesson","Darsga tayyorlandim.","Я подготовился к уроку.","I prepared for the lesson."],
+      ["tushunmoq","понимать","to understand","Mavzuni tushundim.","Я понял тему.","I understood the topic."],
+      ["xato qilmoq","ошибаться","to make a mistake","Ba'zan xato qilaman.","Иногда я ошибаюсь.","Sometimes I make mistakes."],
+      ["tajriba orttirmoq","набираться опыта","to gain experience","Tajriba orttirdim.","Я набрался опыта.","I gained experience."],
+      ["natija","результат","result","Yaxshi natijaga erishdim.","Я достиг хорошего результата.","I achieved a good result."]
+    ],
+    story: {
+      title: "Дорога к знаниям",
+      pairsRu: [
+        "С детства мне нравилось приобретать новые знания, поэтому я много читал и старался изучать разные предметы. Особенно меня привлекали языки и точные науки.",
+        "В университете было непросто: приходилось много заниматься самостоятельной работой и готовиться к урокам поздно вечером. Иногда возникали трудности, но я не сдавался.",
+        "Один преподаватель научил меня ставить реальные цели и не бояться ошибаться. Он говорил, что каждая ошибка помогает лучше понимать материал.",
+        "Перед экзаменами я особенно волновался, потому что от результата зависело моё дальнейшее развитие. Но постепенно я набирался опыта и стал увереннее.",
+        "Сейчас я понимаю, что новые навыки нужно развивать постоянно, а не только перед экзаменом. Учитель оценивает знания, но по-настоящему их ценность определяет сама жизнь."
+      ],
+      pairsUz: [
+        "Bolaligimdan menga yangi bilimlar olish yoqardi, shuning uchun ko'p kitob o'qir va turli fanlarni o'rganishga harakat qilardim. Ayniqsa, tillar va aniq fanlar meni qiziqtirardi.",
+        "Universitetda oson emas edi: ko'p mustaqil ish bajarish va kechqurun darslarga tayyorgarlik ko'rish kerak bo'lardi. Ba'zan qiyinchiliklar yuzaga kelardi, lekin men taslim bo'lmasdim.",
+        "Bir o'qituvchi menga real maqsadlar qo'yishni va xato qilishdan qo'rqmaslikni o'rgatdi. U har bir xato materialni yaxshiroq tushunishga yordam berishini aytardi.",
+        "Imtihonlar oldidan ayniqsa hayajonlanardim, chunki natijaga mening keyingi rivojlanishim bog'liq edi. Ammo asta-sekin tajriba orttirib, o'ziga ishonchim ortdi.",
+        "Hozir tushunamanki, yangi ko'nikmalarni faqat imtihon oldidan emas, doimo rivojlantirish kerak. O'qituvchi bilimni baholaydi, lekin uning haqiqiy qadrini hayotning o'zi belgilaydi."
+      ]
+    },
+    questions: [
+      "Muallifga bolaligidan nima yoqardi?",
+      "Universitetda unga nima qiyin bo'lgan?",
+      "O'qituvchi unga nimani o'rgatgan?",
+      "Imtihonlar oldidan muallif nima uchun hayajonlangan?",
+      "Muallifning fikricha, ko'nikmalarni qachon rivojlantirish kerak?"
+    ]
+  },
+
+  tex: {
+    title: "Texnologiya",
+    words: [
+      ["dastur","программа","program","Yangi dastur yaratdim.","Я создал новую программу.","I created a new program."],
+      ["ilova","приложение","application","Foydali ilova topdim.","Я нашёл полезное приложение.","I found a useful application."],
+      ["yangilanish","обновление","update","Yangilanish o'rnatdim.","Я установил обновление.","I installed an update."],
+      ["ma'lumot","данные","data","Ma'lumotlarni tahlil qildim.","Я проанализировал данные.","I analyzed the data."],
+      ["xavfsizlik","безопасность","security","Xavfsizlikni ta'minladim.","Я обеспечил безопасность.","I ensured security."],
+      ["sun'iy intellekt","искусственный интеллект","artificial intelligence","Sun'iy intellekt rivojlanmoqda.","Искусственный интеллект развивается.","Artificial intelligence is developing."],
+      ["avtomatlashtirish","автоматизация","automation","Jarayonni avtomatlashtirdim.","Я автоматизировал процесс.","I automated the process."],
+      ["qurilma","устройство","device","Yangi qurilma sotib oldim.","Я купил новое устройство.","I bought a new device."],
+      ["tarmoq","сеть","network","Tarmoqqa ulandim.","Я подключился к сети.","I connected to the network."],
+      ["sozlamoq","настраивать","to configure","Tizimni sozladim.","Я настроил систему.","I configured the system."],
+      ["jarayonni tezlashtirish","ускорять процесс","to speed up the process","Ishni tezlashtirdim.","Я ускорил процесс.","I sped up the process."],
+      ["muammoni hal qilmoq","решать проблему","to solve a problem","Muammoni hal qildim.","Я решил проблему.","I solved the problem."],
+      ["innovatsiya","инновация","innovation","Bu haqiqiy innovatsiya.","Это настоящая инновация.","This is a real innovation."],
+      ["qulaylik","удобство","convenience","Qulaylik muhim.","Удобство важно.","Convenience is important."],
+      ["ishlab chiquvchi","разработчик","developer","U yaxshi ishlab chiquvchi.","Он хороший разработчик.","He is a good developer."]
+    ],
+    story: {
+      title: "Мир технологий",
+      pairsRu: [
+        "Несколько лет назад я начал интересоваться новыми технологиями и стал изучать, как работают разные приложения. Меня особенно привлекала тема искусственного интеллекта.",
+        "Однажды я решил сам создать простую программу для автоматизации повседневных задач. Работа с данными оказалась сложнее, чем я ожидал, и мне пришлось многому учиться.",
+        "Каждое обновление системы приносило новые функции, но иногда появлялись проблемы с безопасностью устройства. Мне приходилось быстро решать эти проблемы и настраивать сеть заново.",
+        "Со временем я понял, что настоящая инновация — это не сложность, а удобство для пользователя. Хороший разработчик всегда думает о том, как ускорить процесс для людей.",
+        "Сегодня технологии меняются очень быстро, и я стараюсь не отставать от новых тенденций. Для меня это не просто работа, а способ постоянно развиваться."
+      ],
+      pairsUz: [
+        "Bir necha yil oldin men yangi texnologiyalarga qiziqa boshladim va turli ilovalar qanday ishlashini o'rgana boshladim. Ayniqsa, sun'iy intellekt mavzusi meni jalb qilardi.",
+        "Bir kuni kundalik vazifalarni avtomatlashtirish uchun oddiy dastur yaratishga qaror qildim. Ma'lumotlar bilan ishlash men kutganimdan qiyinroq bo'lib chiqdi va ko'p narsani o'rganishimga to'g'ri keldi.",
+        "Har bir tizim yangilanishi yangi funksiyalar olib kelardi, lekin ba'zan qurilma xavfsizligi bilan bog'liq muammolar paydo bo'lardi. Men bu muammolarni tezda hal qilib, tarmoqni qaytadan sozlashga majbur bo'lardim.",
+        "Vaqt o'tishi bilan tushundimki, haqiqiy innovatsiya murakkablik emas, balki foydalanuvchi uchun qulaylikdir. Yaxshi ishlab chiquvchi doimo odamlar uchun jarayonni qanday tezlashtirish haqida o'ylaydi.",
+        "Bugungi kunda texnologiyalar juda tez o'zgarmoqda va men yangi tendensiyalardan orqada qolmaslikka harakat qilaman. Men uchun bu shunchaki ish emas, balki doimiy rivojlanish yo'li."
+      ]
+    },
+    questions: [
+      "Muallif nimaga qiziqa boshlagan?",
+      "U qanday dastur yaratishga qaror qilgan?",
+      "Yangilanishlar qanday muammolarni keltirib chiqargan?",
+      "Muallifning fikricha, haqiqiy innovatsiya nima?",
+      "Muallif texnologiyalar bilan qanday munosabatda?"
+    ]
+  },
+
+  ekologiya: {
+    title: "Ekologiya",
+    words: [
+      ["atrof-muhit","окружающая среда","environment","Atrof-muhitni asrash kerak.","Нужно беречь окружающую среду.","We need to protect the environment."],
+      ["ifloslanish","загрязнение","pollution","Ifloslanish oshdi.","Загрязнение увеличилось.","Pollution has increased."],
+      ["chiqindi","отходы","waste","Chiqindilarni saraladim.","Я отсортировал отходы.","I sorted the waste."],
+      ["qayta ishlash","переработка","recycling","Qayta ishlash muhim.","Переработка важна.","Recycling is important."],
+      ["tejamkorlik","экономия","saving","Tejamkorlik odat bo'ldi.","Экономия стала привычкой.","Saving became a habit."],
+      ["tabiiy resurs","природный ресурс","natural resource","Tabiiy resurslarni tejayman.","Я экономлю природные ресурсы.","I save natural resources."],
+      ["iqlim o'zgarishi","изменение климата","climate change","Iqlim o'zgarishi muammo.","Изменение климата — проблема.","Climate change is a problem."],
+      ["ekologik","экологичный","eco-friendly","Ekologik mahsulot tanladim.","Я выбрал экологичный продукт.","I chose an eco-friendly product."],
+      ["saqlab qolmoq","сохранять","to preserve","Tabiatni saqlab qolamiz.","Мы сохраняем природу.","We preserve nature."],
+      ["javobgarlik","ответственность","responsibility","Bu mening javobgarligim.","Это моя ответственность.","This is my responsibility."],
+      ["odat o'zgartirmoq","менять привычки","to change habits","Odatlarimni o'zgartirdim.","Я изменил свои привычки.","I changed my habits."],
+      ["energiya tejash","экономия энергии","energy saving","Energiya tejashga harakat qilaman.","Я стараюсь экономить энергию.","I try to save energy."],
+      ["o'simlik ekmoq","сажать растения","to plant","Daraxt ekdim.","Я посадил дерево.","I planted a tree."],
+      ["muammo","проблема","problem","Bu jiddiy muammo.","Это серьёзная проблема.","This is a serious problem."],
+      ["hissa qo'shmoq","вносить вклад","to contribute","Har kim hissa qo'shishi kerak.","Каждый должен вносить вклад.","Everyone should contribute."]
+    ],
+    story: {
+      title: "Забота о планете",
+      pairsRu: [
+        "В последние годы я стал больше задумываться об окружающей среде и о том, как загрязнение влияет на нашу планету. Раньше я не обращал на это особого внимания.",
+        "Сначала я начал с малого: стал сортировать отходы для переработки и покупать меньше пластика. Это потребовало изменить некоторые привычки, но оказалось не так сложно.",
+        "Я также стараюсь экономить природные ресурсы, например, экономить воду и энергию дома. Изменение климата стало для меня не абстрактной проблемой, а личной ответственностью.",
+        "Каждую весну я сажаю несколько растений вместе с соседями, чтобы сохранить немного зелени в городе. Маленький вклад каждого человека действительно имеет значение.",
+        "Я понял, что экологичный образ жизни начинается с простых решений. Если каждый внесёт свой вклад, вместе мы сможем сохранить планету для будущих поколений."
+      ],
+      pairsUz: [
+        "So'nggi yillarda men atrof-muhit haqida va ifloslanish sayyoramizga qanday ta'sir qilishi haqida ko'proq o'ylay boshladim. Ilgari bunga alohida e'tibor bermasdim.",
+        "Avvaliga kichikdan boshladim: chiqindilarni qayta ishlash uchun saralashni va kamroq plastik sotib olishni boshladim. Bu ba'zi odatlarimni o'zgartirishni talab qildi, lekin unchalik qiyin bo'lmadi.",
+        "Shuningdek, tabiiy resurslarni tejashga, masalan, uyda suv va energiyani tejashga harakat qilaman. Iqlim o'zgarishi men uchun mavhum muammo emas, balki shaxsiy javobgarlikka aylandi.",
+        "Har bahorda qo'shnilar bilan birga bir nechta o'simlik ekaman, shaharda biroz yashillikni saqlab qolish uchun. Har bir odamning kichik hissasi haqiqatan ham ahamiyatga ega.",
+        "Men tushundimki, ekologik turmush tarzi oddiy qarorlardan boshlanadi. Agar har kim o'z hissasini qo'shsa, biz sayyorani kelajak avlodlar uchun birgalikda saqlab qola olamiz."
+      ]
+    },
+    questions: [
+      "Muallif nima haqida ko'proq o'ylay boshlagan?",
+      "U qanday kichik o'zgarishlardan boshlagan?",
+      "Iqlim o'zgarishi muallif uchun nimaga aylangan?",
+      "Muallif har bahorda nima qiladi?",
+      "Muallifning fikricha, ekologik turmush tarzi nimadan boshlanadi?"
+    ]
+  },
+
+  moliya: {
+    title: "Moliya",
+    words: [
+      ["byudjet","бюджет","budget","Byudjetni rejalashtirdim.","Я спланировал бюджет.","I planned the budget."],
+      ["jamg'armoq","сберегать","to save (money)","Har oy jamg'araman.","Я коплю каждый месяц.","I save every month."],
+      ["xarajat","расход","expense","Xarajatlarni kamaytirdim.","Я сократил расходы.","I reduced expenses."],
+      ["daromad","доход","income","Daromadim oshdi.","Мой доход увеличился.","My income increased."],
+      ["investitsiya","инвестиция","investment","Investitsiya qildim.","Я сделал инвестицию.","I made an investment."],
+      ["qarz","долг","debt","Qarzdan qochaman.","Я избегаю долгов.","I avoid debt."],
+      ["rejalashtirish","планирование","planning","Moliyaviy rejalashtirish muhim.","Финансовое планирование важно.","Financial planning is important."],
+      ["tejamkorlik","экономия","saving","Tejamkorlik odat bo'ldi.","Экономия стала привычкой.","Saving became a habit."],
+      ["bank hisobi","банковский счёт","bank account","Bank hisobi ochdim.","Я открыл банковский счёт.","I opened a bank account."],
+      ["foyda","прибыль","profit","Kichik foyda oldim.","Я получил небольшую прибыль.","I got a small profit."],
+      ["xavf","риск","risk","Xavfni baholadim.","Я оценил риск.","I assessed the risk."],
+      ["moliyaviy erkinlik","финансовая независимость","financial independence","Moliyaviy erkinlikka intilaman.","Я стремлюсь к финансовой независимости.","I strive for financial independence."],
+      ["narx","цена","price","Narxni solishtirdim.","Я сравнил цену.","I compared the price."],
+      ["sotib olish","покупка","purchase","Katta xarid qildim.","Я сделал крупную покупку.","I made a big purchase."],
+      ["maqsad","цель","goal","Aniq maqsad qo'ydim.","Я поставил чёткую цель.","I set a clear goal."]
+    ],
+    story: {
+      title: "Финансовая грамотность",
+      pairsRu: [
+        "В прошлом году я решил серьёзно заняться планированием своего бюджета, потому что часто тратил деньги необдуманно. Первым шагом стало разделение доходов и расходов.",
+        "Я начал сберегать небольшую часть каждой зарплаты и открыл отдельный банковский счёт для сбережений. Это помогло мне избежать лишних долгов.",
+        "Постепенно я стал интересоваться инвестициями, но понимал, что любой риск нужно оценивать заранее. Моей целью была финансовая независимость, а не быстрая прибыль.",
+        "Перед каждой крупной покупкой я стараюсь сравнивать цену и реальную необходимость вещи. Экономия стала для меня не ограничением, а разумной привычкой.",
+        "Сейчас я чувствую себя увереннее, потому что у меня есть чёткий план. Я понял, что финансовая грамотность важна для каждого человека, а не только для бизнесменов."
+      ],
+      pairsUz: [
+        "O'tgan yili men o'z byudjetimni jiddiy rejalashtirishga qaror qildim, chunki tez-tez pulni o'ylamasdan sarflardim. Birinchi qadam daromad va xarajatlarni ajratish bo'ldi.",
+        "Men har oylik maoshimning bir qismini jamg'ara boshladim va jamg'armalar uchun alohida bank hisobi ochdim. Bu ortiqcha qarzlardan qochishga yordam berdi.",
+        "Asta-sekin investitsiyalarga qiziqa boshladim, lekin har qanday xavfni oldindan baholash kerakligini tushunardim. Mening maqsadim tezkor foyda emas, moliyaviy erkinlik edi.",
+        "Har bir katta xarid oldidan narx va buyumning haqiqiy zarurligini solishtirishga harakat qilaman. Tejamkorlik men uchun cheklov emas, balki oqilona odatga aylandi.",
+        "Hozir o'zimni ancha ishonchli his qilaman, chunki menda aniq reja bor. Men tushundimki, moliyaviy savodxonlik faqat tadbirkorlar uchun emas, har bir inson uchun muhim."
+      ]
+    },
+    questions: [
+      "Muallif nima uchun byudjetni rejalashtirishga qaror qilgan?",
+      "U jamg'arish uchun nima qilgan?",
+      "Muallifning investitsiyadagi maqsadi nima bo'lgan?",
+      "Katta xarid oldidan u nimani solishtiradi?",
+      "Muallifning fikricha, moliyaviy savodxonlik kimlar uchun muhim?"
+    ]
+  },
+
+  obhavo: {
+    title: "Ob-havo",
+    words: [
+      ["ob-havo","погода","weather","Bugun ob-havo yaxshi.","Сегодня хорошая погода.","The weather is good today."],
+      ["harorat","температура","temperature","Harorat pasaydi.","Температура понизилась.","The temperature dropped."],
+      ["yomg'ir yog'moq","идти дождь (дождь идёт)","to rain","Tashqarida yomg'ir yog'yapti.","На улице идёт дождь.","It's raining outside."],
+      ["shamol esmoq","дуть (о ветре)","wind blows","Kuchli shamol esyapti.","Дует сильный ветер.","A strong wind is blowing."],
+      ["bulut","облако","cloud","Osmon bulutlar bilan qoplangan.","Небо покрыто облаками.","The sky is covered with clouds."],
+      ["quyosh","солнце","sun","Quyosh yorqin porlayapti.","Солнце ярко светит.","The sun is shining brightly."],
+      ["sovuq","холод","cold","Bugun juda sovuq.","Сегодня очень холодно.","It's very cold today."],
+      ["issiq","жара","heat","Yozda issiq bo'ladi.","Летом бывает жара.","It's hot in summer."],
+      ["namlik","влажность","humidity","Namlik yuqori.","Влажность высокая.","The humidity is high."],
+      ["bashorat qilmoq","прогнозировать","to forecast","Ob-havoni bashorat qilishdi.","Погоду спрогнозировали.","They forecasted the weather."],
+      ["mavsum","сезон","season","Har bir mavsum o'zgacha.","Каждый сезон особенный.","Each season is special."],
+      ["tuman","туман","fog","Ertalab tuman bor edi.","Утром был туман.","There was fog in the morning."],
+      ["qor yog'moq","идти снег (снег идёт)","to snow","Qishda qor yog'adi.","Зимой идёт снег.","It snows in winter."],
+      ["iqlim","климат","climate","Iqlim o'zgarmoqda.","Климат меняется.","The climate is changing."],
+      ["tabiat hodisasi","природное явление","natural phenomenon","Bu qiziq tabiat hodisasi.","Это интересное природное явление.","This is an interesting natural phenomenon."]
+    ],
+    story: {
+      title: "Переменчивая погода",
+      pairsRu: [
+        "Каждое утро я проверяю погоду, прежде чем выйти из дома. Мне важно знать температуру и понимать, нужно ли брать зонт.",
+        "Вчера синоптики прогнозировали дождь, но вместо этого дул сильный ветер и было довольно холодно. Небо было покрыто облаками весь день.",
+        "Я заметил, что каждый сезон приносит свои особенности: летом бывает сильная жара и высокая влажность, а зимой — снег и туман.",
+        "Изменение климата делает погоду менее предсказуемой, поэтому даже точный прогноз иногда не сбывается. Учёные изучают природные явления, чтобы лучше понимать эти изменения.",
+        "Я стараюсь одеваться по погоде и не жаловаться на холод или жару. В конце концов, разная погода делает каждый день немного особенным."
+      ],
+      pairsUz: [
+        "Har kuni ertalab uydan chiqishdan oldin ob-havoni tekshiraman. Harorat qanchaligini bilish va soyabon olish kerakligini tushunish men uchun muhim.",
+        "Kecha meteorologlar yomg'ir yog'ishini bashorat qilishgan edi, ammo uning o'rniga kuchli shamol esdi va ancha sovuq bo'ldi. Kun bo'yi osmon bulutlar bilan qoplangan edi.",
+        "Har bir mavsum o'z xususiyatlarini olib kelishini payqadim: yozda kuchli issiq va yuqori namlik bo'ladi, qishda esa qor va tuman bo'ladi.",
+        "Iqlim o'zgarishi ob-havoni kamroq bashorat qilinadigan qiladi, shuning uchun hatto aniq bashorat ham ba'zan amalga oshmaydi. Olimlar bu o'zgarishlarni yaxshiroq tushunish uchun tabiat hodisalarini o'rganishadi.",
+        "Men ob-havoga mos kiyinishga va sovuq yoki issiqdan shikoyat qilmaslikka harakat qilaman. Oxir-oqibat, turli xil ob-havo har kunni biroz alohida qiladi."
+      ]
+    },
+    questions: [
+      "Muallif har kuni ertalab nima qiladi?",
+      "Kecha ob-havo qanday bo'lgan?",
+      "Yoz va qish mavsumlari qanday farq qiladi?",
+      "Iqlim o'zgarishi ob-havoga qanday ta'sir qiladi?",
+      "Muallif ob-havoga qanday munosabatda bo'lishga harakat qiladi?"
+    ]
+  },
+
+  sport: {
+    title: "Sport",
+    words: [
+      ["mashg'ulot","тренировка","training","Har kuni mashg'ulot o'tkazaman.","Я каждый день провожу тренировку.","I hold a training every day."],
+      ["musobaqa","соревнование","competition","Musobaqada g'olib bo'ldik.","Мы победили в соревновании.","We won the competition."],
+      ["jamoa","команда","team","Bizning jamoamiz kuchli.","Наша команда сильная.","Our team is strong."],
+      ["g'alaba qozonmoq","побеждать","to win","Biz g'alaba qozondik.","Мы победили.","We won."],
+      ["mag'lub bo'lmoq","проигрывать","to lose","Musobaqada mag'lub bo'ldik.","Мы проиграли в соревновании.","We lost the competition."],
+      ["sportchi","спортсмен","athlete","U mashhur sportchi.","Он известный спортсмен.","He is a famous athlete."],
+      ["natija ko'rsatmoq","показывать результат","to show a result","U yaxshi natija ko'rsatdi.","Он показал хороший результат.","He showed a good result."],
+      ["chidamlilik","выносливость","endurance","Chidamlilik muhim.","Выносливость важна.","Endurance is important."],
+      ["kuch","сила","strength","Unda katta kuch bor.","У него большая сила.","He has great strength."],
+      ["tezlik","скорость","speed","Tezligim oshdi.","Моя скорость увеличилась.","My speed increased."],
+      ["mahorat","мастерство","skill","U yuqori mahoratga ega.","У него высокое мастерство.","He has high skill."],
+      ["musobaqaga tayyorlanmoq","готовиться к соревнованию","to prepare for a competition","Musobaqaga tayyorlanyapman.","Я готовлюсь к соревнованию.","I am preparing for the competition."],
+      ["sog'lomlashtirmoq","оздоравливать","to make healthier","Sport tanani sog'lomlashtiradi.","Спорт оздоравливает тело.","Sport makes the body healthier."],
+      ["maqsadga intilish","стремление к цели","striving for a goal","Maqsadga intilish muhim.","Стремление к цели важно.","Striving for a goal is important."],
+      ["jismoniy faollik","физическая активность","physical activity","Jismoniy faollik foydali.","Физическая активность полезна.","Physical activity is beneficial."]
+    ],
+    story: {
+      title: "Путь спортсмена",
+      pairsRu: [
+        "С детства я занимаюсь спортом, потому что тренировки помогают мне чувствовать себя сильнее и увереннее. Физическая активность стала частью моей повседневной жизни.",
+        "Перед важным соревнованием я всегда особенно тщательно готовлюсь: увеличиваю нагрузку и слежу за питанием. Каждая тренировка развивает мою выносливость и скорость.",
+        "В прошлом году наша команда участвовала в городском соревновании. Сначала мы проигрывали, но благодаря упорству смогли показать хороший результат в финале.",
+        "Я понял, что настоящее мастерство приходит не сразу, а через постоянные тренировки и стремление к цели. Даже опытные спортсмены продолжают учиться.",
+        "Побеждать приятно, но для меня спорт — это в первую очередь сила воли и здоровье. Каждый раз, выходя на поле, я чувствую себя лучше."
+      ],
+      pairsUz: [
+        "Bolaligimdan sport bilan shug'ullanaman, chunki mashg'ulotlar o'zimni kuchliroq va o'ziga ishonchliroq his qilishimga yordam beradi. Jismoniy faollik kundalik hayotimning bir qismiga aylandi.",
+        "Muhim musobaqa oldidan har doim ayniqsa diqqat bilan tayyorlanaman: yukni oshiraman va ovqatlanishga e'tibor beraman. Har bir mashg'ulot mening chidamliligim va tezligimni rivojlantiradi.",
+        "O'tgan yili bizning jamoamiz shahar musobaqasida ishtirok etdi. Avvaliga mag'lub bo'lardik, lekin qat'iyat tufayli finalda yaxshi natija ko'rsata oldik.",
+        "Tushundimki, haqiqiy mahorat darhol emas, balki doimiy mashg'ulotlar va maqsadga intilish orqali keladi. Hatto tajribali sportchilar ham o'rganishda davom etishadi.",
+        "G'alaba qozonish yoqimli, lekin men uchun sport avvalambor iroda kuchi va sog'liqdir. Har safar maydonga chiqqanimda o'zimni yaxshiroq his qilaman."
+      ]
+    },
+    questions: [
+      "Muallif nima uchun sport bilan shug'ullanadi?",
+      "Musobaqa oldidan u qanday tayyorlanadi?",
+      "O'tgan yilgi musobaqada jamoa qanday natijaga erishdi?",
+      "Muallifning fikricha, haqiqiy mahorat qanday keladi?",
+      "Muallif uchun sport nimani anglatadi?"
+    ]
+  },
+
+  oshxona: {
+    title: "Oshxona va pazandachilik",
+    words: [
+      ["taom tayyorlamoq","готовить еду","to cook food","Kechqurun taom tayyorladim.","Вечером я приготовил еду.","I cooked food in the evening."],
+      ["retsept","рецепт","recipe","Yangi retsept sinab ko'rdim.","Я попробовал новый рецепт.","I tried a new recipe."],
+      ["ta'm","вкус","taste","Taomning ta'mi ajoyib.","Вкус блюда отличный.","The taste of the dish is great."],
+      ["masalliq","ингредиент","ingredient","Masalliqlarni sotib oldim.","Я купил ингредиенты.","I bought the ingredients."],
+      ["pishirmoq","готовить/жарить","to cook/fry","Go'shtni pishirdim.","Я приготовил мясо.","I cooked the meat."],
+      ["tuz solmoq","солить","to salt","Taomga tuz soldim.","Я посолил блюдо.","I salted the dish."],
+      ["ziravor","специя","spice","Ziravor qo'shdim.","Я добавил специю.","I added a spice."],
+      ["milliy taom","национальное блюдо","national dish","Milliy taom tayyorladim.","Я приготовил национальное блюдо.","I cooked a national dish."],
+      ["mehmon kutmoq","принимать гостей","to host guests","Bugun mehmon kutamiz.","Сегодня мы принимаем гостей.","We are hosting guests today."],
+      ["dasturxon","накрытый стол","set table","Dasturxon yozdim.","Я накрыл стол.","I set the table."],
+      ["mahorat bilan","мастерски","skillfully","U mahorat bilan pishirdi.","Он мастерски приготовил.","He cooked skillfully."],
+      ["yangi retsept sinab ko'rmoq","пробовать новый рецепт","to try a new recipe","Yangi retsept sinab ko'rdim.","Я попробовал новый рецепт.","I tried a new recipe."],
+      ["ovqat pishirish san'ati","кулинарное искусство","culinary art","Ovqat pishirish san'ati qiziq.","Кулинарное искусство интересно.","Culinary art is interesting."],
+      ["yoqimli hid","приятный запах","pleasant smell","Uyda yoqimli hid bor.","В доме приятный запах.","There is a pleasant smell in the house."],
+      ["tayyorgarlik ko'rmoq","готовиться","to prepare","Bayramga tayyorgarlik ko'rdim.","Я готовился к празднику.","I prepared for the holiday."]
+    ],
+    story: {
+      title: "Секреты кухни",
+      pairsRu: [
+        "С детства я любил наблюдать, как бабушка готовит еду на кухне. Приятный запах специй и национальных блюд наполнял весь дом.",
+        "Постепенно я начал сам пробовать новые рецепты. Сначала было сложно правильно посолить блюдо и подобрать нужные специи, но с каждым разом получалось лучше.",
+        "Когда я принимаю гостей, я всегда готовлюсь заранее: выбираю ингредиенты, накрываю стол и стараюсь удивить всех новым блюдом.",
+        "Кулинарное искусство требует терпения и внимания к деталям. Хороший вкус блюда зависит не только от рецепта, но и от того, как мастерски его приготовили.",
+        "Сейчас готовка стала для меня способом отдохнуть и порадовать близких. Каждое национальное блюдо хранит частичку истории и семейных традиций."
+      ],
+      pairsUz: [
+        "Bolaligimdan buvimning oshxonada ovqat tayyorlashini kuzatishni yaxshi ko'rardim. Ziravorlar va milliy taomlarning yoqimli hidi butun uyni to'ldirardi.",
+        "Asta-sekin men o'zim yangi retseptlarni sinab ko'ra boshladim. Avvaliga taomni to'g'ri tuzlash va kerakli ziravorlarni tanlash qiyin edi, lekin har safar yaxshiroq chiqa boshladi.",
+        "Mehmon kutganimda har doim oldindan tayyorgarlik ko'raman: masalliqlarni tanlayman, dasturxon yozaman va hammani yangi taom bilan hayratda qoldirishga harakat qilaman.",
+        "Ovqat pishirish san'ati sabr va detallarga e'tibor talab qiladi. Taomning yaxshi ta'mi nafaqat retseptga, balki uni qanchalik mahorat bilan tayyorlanganiga bog'liq.",
+        "Hozir ovqat pishirish men uchun dam olish va yaqinlarimni xursand qilish usuliga aylandi. Har bir milliy taom tarix va oilaviy an'analarning bir bo'lagini saqlaydi."
+      ]
+    },
+    questions: [
+      "Muallifga bolaligida nima yoqardi?",
+      "U yangi retseptlarni sinab ko'rganida qanday qiyinchiliklarga duch kelgan?",
+      "Mehmon kutganda u qanday tayyorgarlik ko'radi?",
+      "Taomning yaxshi ta'mi nimaga bog'liq?",
+      "Hozir ovqat pishirish muallif uchun nimani anglatadi?"
+    ]
+  },
+
+  kino: {
+    title: "Kino va san'at",
+    words: [
+      ["film tomosha qilmoq","смотреть фильм","to watch a movie","Kecha film tomosha qildim.","Вчера я смотрел фильм.","I watched a movie yesterday."],
+      ["rejissyor","режиссёр","director","Rejissyor ajoyib ishladi.","Режиссёр отлично поработал.","The director did a great job."],
+      ["rol o'ynamoq","играть роль","to play a role","U bosh rolni o'ynadi.","Он сыграл главную роль.","He played the main role."],
+      ["syujet","сюжет","plot","Syujet qiziqarli edi.","Сюжет был интересным.","The plot was interesting."],
+      ["ta'sirlanmoq","впечатляться","to be impressed","Men juda ta'sirlandim.","Я был очень впечатлён.","I was very impressed."],
+      ["asar","произведение","work (of art)","Bu ajoyib asar.","Это прекрасное произведение.","This is a wonderful work."],
+      ["rassom","художник","artist","U mashhur rassom.","Он известный художник.","He is a famous artist."],
+      ["tasvirlamoq","изображать","to depict","U hayotni tasvirlaydi.","Он изображает жизнь.","He depicts life."],
+      ["ijodkorlik","творчество","creativity","Uning ijodkorligi kuchli.","Его творчество сильное.","His creativity is strong."],
+      ["namoyish","показ/выставка","screening/exhibition","Film namoyishi bo'ldi.","Состоялся показ фильма.","There was a film screening."],
+      ["tanqid qilmoq","критиковать","to criticize","Asarni tanqid qildim.","Я критиковал произведение.","I criticized the work."],
+      ["teatr","театр","theater","Teatrga bordim.","Я пошёл в театр.","I went to the theater."],
+      ["sahna","сцена","stage","Aktyor sahnaga chiqdi.","Актёр вышел на сцену.","The actor came out on stage."],
+      ["tomoshabin","зритель","viewer","Tomoshabinlar ko'p edi.","Зрителей было много.","There were many viewers."],
+      ["badiiy did","художественный вкус","artistic taste","Unda yaxshi badiiy did bor.","У него хороший художественный вкус.","He has good artistic taste."]
+    ],
+    story: {
+      title: "Мир кино и искусства",
+      pairsRu: [
+        "Я люблю смотреть фильмы разных жанров, потому что каждое произведение по-своему интересно. Особенно меня впечатляет работа хороших режиссёров.",
+        "Недавно я посмотрел фильм, в котором актёр мастерски сыграл главную роль. Сюжет был необычным, и я долго думал о нём после просмотра.",
+        "Я также люблю ходить в театр и наблюдать за тем, как актёры оживают на сцене. Живое искусство производит на зрителя особое впечатление.",
+        "Иногда я хожу на выставки художников, где можно увидеть, как творчество изображает реальность по-новому. Не все произведения мне нравятся, и я не боюсь их критиковать.",
+        "Со временем у меня сформировался собственный художественный вкус. Кино и искусство помогают мне лучше понимать людей и мир вокруг."
+      ],
+      pairsUz: [
+        "Men turli janrdagi filmlarni tomosha qilishni yaxshi ko'raman, chunki har bir asar o'ziga xos tarzda qiziqarli. Ayniqsa, yaxshi rejissyorlarning ishi meni ta'sirlantiradi.",
+        "Yaqinda men aktyor bosh rolni mahorat bilan o'ynagan filmni ko'rdim. Syujet g'ayrioddiy edi va tomosha qilgandan keyin uzoq vaqt u haqida o'yladim.",
+        "Men shuningdek teatrga borishni va aktyorlar sahnada qanday jonlanishini kuzatishni yaxshi ko'raman. Jonli san'at tomoshabinga alohida taassurot qoldiradi.",
+        "Ba'zan rassomlarning ko'rgazmalariga boraman, u yerda ijodkorlik voqelikni qanday yangicha tasvirlashini ko'rish mumkin. Har bir asar menga yoqavermaydi va men ularni tanqid qilishdan qo'rqmayman.",
+        "Vaqt o'tishi bilan menda o'zimning badiiy didim shakllandi. Kino va san'at odamlarni va atrofimizdagi dunyoni yaxshiroq tushunishimga yordam beradi."
+      ]
+    },
+    questions: [
+      "Muallif nima uchun turli janrdagi filmlarni yaxshi ko'radi?",
+      "Yaqinda ko'rgan filmi haqida nima deydi?",
+      "Muallif teatrni nima uchun yoqtiradi?",
+      "U rassomlar ko'rgazmasida nimani ko'rishni yaxshi ko'radi?",
+      "Vaqt o'tishi bilan muallifda nima shakllangan?"
+    ]
+  },
+
+  kitob: {
+    title: "Kitob va adabiyot",
+    words: [
+      ["kitob o'qimoq","читать книгу","to read a book","Har kuni kitob o'qiyman.","Я каждый день читаю книгу.","I read a book every day."],
+      ["muallif","автор","author","Muallif yaxshi yozgan.","Автор хорошо написал.","The author wrote well."],
+      ["qahramon","герой (персонаж)","character","Bosh qahramon jasur edi.","Главный герой был смелым.","The main character was brave."],
+      ["voqea","событие","event","Qiziqarli voqea sodir bo'ldi.","Произошло интересное событие.","An interesting event happened."],
+      ["tasavvur qilmoq","воображать","to imagine","Men buni tasavvur qildim.","Я это вообразил.","I imagined this."],
+      ["sahifa","страница","page","Yangi sahifani ochdim.","Я открыл новую страницу.","I opened a new page."],
+      ["janr","жанр","genre","Bu mening sevimli janrim.","Это мой любимый жанр.","This is my favorite genre."],
+      ["she'r","стихотворение","poem","She'r yozdim.","Я написал стихотворение.","I wrote a poem."],
+      ["asar yozmoq","писать произведение","to write a work","U asar yozdi.","Он написал произведение.","He wrote a work."],
+      ["kutubxona","библиотека","library","Kutubxonaga bordim.","Я пошёл в библиотеку.","I went to the library."],
+      ["mutolaa","чтение","reading","Mutolaa foydali.","Чтение полезно.","Reading is useful."],
+      ["fikr yuritmoq","размышлять","to reflect","Men bu haqda fikr yuritdim.","Я размышлял об этом.","I reflected on this."],
+      ["qiziqarli syujet","увлекательный сюжет","captivating plot","Kitobda qiziqarli syujet bor.","В книге увлекательный сюжет.","The book has a captivating plot."],
+      ["adabiyot","литература","literature","Adabiyotni yaxshi ko'raman.","Я люблю литературу.","I love literature."],
+      ["ma'no","смысл","meaning","Asarning ma'nosi chuqur.","Смысл произведения глубокий.","The meaning of the work is deep."]
+    ],
+    story: {
+      title: "Мир книг",
+      pairsRu: [
+        "С раннего детства я много читал, потому что литература открывала для меня новые миры. Я мог часами сидеть в библиотеке и выбирать книги разных жанров.",
+        "Одна книга особенно повлияла на меня: автор так живо описал главного героя, что я мог легко представить каждое событие.",
+        "Читая, я всегда стараюсь размышлять о смысле произведения, а не просто следить за увлекательным сюжетом. Хорошая книга заставляет задуматься о жизни.",
+        "Иногда я пробую сам писать: стихотворения или короткие рассказы. Это помогает мне лучше понимать, как трудно создать интересное произведение.",
+        "Чтение стало частью моей повседневной жизни. Каждая новая страница — это возможность узнать что-то новое о мире и о себе."
+      ],
+      pairsUz: [
+        "Bolaligimdan ko'p kitob o'qiganman, chunki adabiyot men uchun yangi dunyolarni ochib berardi. Kutubxonada soatlab o'tirib, turli janrdagi kitoblarni tanlay olardim.",
+        "Bitta kitob menga ayniqsa ta'sir qilgan: muallif bosh qahramonni shunday jonli tasvirlaganki, men har bir voqeani osongina tasavvur qila olardim.",
+        "O'qiyotganda men doim asarning ma'nosi haqida fikr yuritishga harakat qilaman, shunchaki qiziqarli syujetni kuzatib emas. Yaxshi kitob hayot haqida o'ylashga majbur qiladi.",
+        "Ba'zan o'zim ham yozishga urinaman: she'rlar yoki qisqa hikoyalar. Bu qiziqarli asar yaratish qanchalik qiyinligini yaxshiroq tushunishimga yordam beradi.",
+        "Mutolaa mening kundalik hayotimning bir qismiga aylandi. Har bir yangi sahifa — dunyo va o'zim haqida yangi narsa bilishga imkoniyat."
+      ]
+    },
+    questions: [
+      "Muallif bolaligida nima qilgan?",
+      "Uni qaysi kitob ayniqsa ta'sirlantirgan?",
+      "O'qiyotganda u nima haqida fikr yuritishga harakat qiladi?",
+      "Muallif o'zi nima yozishga urinadi?",
+      "Mutolaa muallif uchun nimani anglatadi?"
+    ]
+  },
+
+  muzika: {
+    title: "Musiqa",
+    words: [
+      ["musiqa tinglamoq","слушать музыку","to listen to music","Men musiqa tinglayman.","Я слушаю музыку.","I listen to music."],
+      ["qo'shiq aytmoq","петь песню","to sing a song","U qo'shiq aytdi.","Он спел песню.","He sang a song."],
+      ["asbob chalmoq","играть на инструменте","to play an instrument","Gitara chalaman.","Я играю на гитаре.","I play the guitar."],
+      ["ohang","мелодия","melody","Bu ohang chiroyli.","Эта мелодия красивая.","This melody is beautiful."],
+      ["konsert","концерт","concert","Konsertga bordim.","Я пошёл на концерт.","I went to a concert."],
+      ["ijrochi","исполнитель","performer","Ijrochi ajoyib kuyladi.","Исполнитель отлично спел.","The performer sang great."],
+      ["ovoz","голос","voice","Uning ovozi kuchli.","У него сильный голос.","He has a strong voice."],
+      ["ritm","ритм","rhythm","Ritmni his qildim.","Я почувствовал ритм.","I felt the rhythm."],
+      ["his-tuyg'u ifodalamoq","выражать чувства","to express feelings","Musiqa his-tuyg'uni ifodalaydi.","Музыка выражает чувства.","Music expresses feelings."],
+      ["kompozitor","композитор","composer","Kompozitor asar yaratdi.","Композитор создал произведение.","The composer created a work."],
+      ["asar yaratmoq","создавать произведение","to create a work","U yangi asar yaratdi.","Он создал новое произведение.","He created a new work."],
+      ["mashq qilmoq","репетировать","to rehearse","Har kuni mashq qilaman.","Я репетирую каждый день.","I rehearse every day."],
+      ["tinglovchi","слушатель","listener","Tinglovchilar ko'p edi.","Слушателей было много.","There were many listeners."],
+      ["musiqiy uslub","музыкальный стиль","musical style","Bu uning musiqiy uslubi.","Это его музыкальный стиль.","This is his musical style."],
+      ["taassurot qoldirmoq","оставлять впечатление","to leave an impression","Konsert taassurot qoldirdi.","Концерт оставил впечатление.","The concert left an impression."]
+    ],
+    story: {
+      title: "Сила музыки",
+      pairsRu: [
+        "Музыка всегда занимала важное место в моей жизни, потому что она помогает мне выражать чувства, которые трудно передать словами.",
+        "В детстве я начал учиться играть на инструменте и часто репетировал дома. Постепенно я стал лучше понимать ритм и мелодию.",
+        "Недавно я побывал на концерте своего любимого исполнителя. Его голос и энергия оставили на меня незабываемое впечатление.",
+        "Мне нравится, как разные композиторы создают произведения в разном музыкальном стиле. Каждая мелодия рассказывает свою историю.",
+        "Сейчас я не только слушаю музыку, но и стараюсь понимать её глубже. Хороший слушатель умеет чувствовать то, что хотел передать автор."
+      ],
+      pairsUz: [
+        "Musiqa hayotimda doim muhim o'rin egallagan, chunki u so'z bilan aytib bo'lmaydigan tuyg'ularni ifodalashga yordam beradi.",
+        "Bolaligimda asbob chalishni o'rgana boshladim va uyda tez-tez mashq qilardim. Asta-sekin ritm va ohangni yaxshiroq tushuna boshladim.",
+        "Yaqinda sevimli ijrochimning konsertida bo'ldim. Uning ovozi va energiyasi menda unutilmas taassurot qoldirdi.",
+        "Menga turli kompozitorlarning turli musiqiy uslubda asar yaratishi yoqadi. Har bir ohang o'z tarixini aytib beradi.",
+        "Hozir men nafaqat musiqa tinglayman, balki uni chuqurroq tushunishga harakat qilaman. Yaxshi tinglovchi muallif nimani yetkazmoqchi bo'lganini his qila oladi."
+      ]
+    },
+    questions: [
+      "Musiqa muallif hayotida qanday o'rin egallaydi?",
+      "Bolaligida u nima qilgan?",
+      "Yaqinda muallif qayerga borgan?",
+      "Muallifga kompozitorlar haqida nima yoqadi?",
+      "Yaxshi tinglovchi nima qila oladi?"
+    ]
+  },
+
+  bozor: {
+    title: "Bozor va xarid",
+    words: [
+      ["xarid qilmoq","покупать","to buy","Men non xarid qildim.","Я купил хлеб.","I bought bread."],
+      ["narxni solishtirmoq","сравнивать цену","to compare price","Narxlarni solishtirdim.","Я сравнил цены.","I compared prices."],
+      ["chegirma","скидка","discount","Katta chegirma bor.","Есть большая скидка.","There is a big discount."],
+      ["mahsulot","товар","product","Yangi mahsulot chiqdi.","Вышел новый товар.","A new product came out."],
+      ["sifat","качество","quality","Sifat yuqori.","Качество высокое.","The quality is high."],
+      ["do'kon","магазин","shop","Do'konga bordim.","Я пошёл в магазин.","I went to the shop."],
+      ["sotuvchi","продавец","seller","Sotuvchi yordam berdi.","Продавец помог.","The seller helped."],
+      ["pul sarflamoq","тратить деньги","to spend money","Ko'p pul sarfladim.","Я потратил много денег.","I spent a lot of money."],
+      ["kerakli narsa","нужная вещь","needed thing","Kerakli narsani topdim.","Я нашёл нужную вещь.","I found the needed thing."],
+      ["tejash","экономия","saving","Tejash muhim.","Экономия важна.","Saving is important."],
+      ["onlayn xarid","онлайн-покупка","online purchase","Onlayn xarid qildim.","Я сделал онлайн-покупку.","I made an online purchase."],
+      ["yetkazib berish","доставка","delivery","Yetkazib berish tez.","Доставка быстрая.","The delivery is fast."],
+      ["tanlov","выбор","choice","Katta tanlov bor.","Есть большой выбор.","There is a big choice."],
+      ["qaytarish","возврат","return","Mahsulotni qaytardim.","Я вернул товар.","I returned the product."],
+      ["mijoz","клиент","customer","Mijoz mamnun qoldi.","Клиент остался доволен.","The customer was satisfied."]
+    ],
+    story: {
+      title: "Разумные покупки",
+      pairsRu: [
+        "Раньше я тратил деньги необдуманно, покупая вещи, которые мне на самом деле не были нужны. Со временем я понял, что нужно быть внимательнее.",
+        "Теперь перед покупкой я всегда сравниваю цену в разных магазинах и обращаю внимание на качество товара. Хорошая скидка радует, но не должна быть главной причиной покупки.",
+        "Онлайн-покупки стали для меня удобным способом делать выбор, не выходя из дома. Доставка обычно занимает несколько дней.",
+        "Иногда продавец предлагает товар, который на самом деле не нужен клиенту. В таких случаях я стараюсь думать только о действительно нужных вещах.",
+        "Если товар оказывается некачественным, я не боюсь оформить возврат. Экономия — это не отказ от покупок, а разумный подход к тратам."
+      ],
+      pairsUz: [
+        "Ilgari kerak bo'lmagan narsalarni sotib olib, pulni o'ylamasdan sarflar edim. Vaqt o'tishi bilan ehtiyotkorroq bo'lish kerakligini tushundim.",
+        "Endi xarid qilishdan oldin har doim turli do'konlardagi narxni solishtiraman va mahsulot sifatiga e'tibor beraman. Yaxshi chegirma xursand qiladi, lekin xariddagi asosiy sabab bo'lmasligi kerak.",
+        "Onlayn xarid men uchun uydan chiqmay tanlov qilishning qulay usuliga aylandi. Yetkazib berish odatda bir necha kun davom etadi.",
+        "Ba'zan sotuvchi mijozga aslida kerak bo'lmagan mahsulotni taklif qiladi. Bunday holatlarda men faqat haqiqatan kerakli narsalar haqida o'ylashga harakat qilaman.",
+        "Agar mahsulot sifatsiz chiqib qolsa, qaytarish rasmiylashtirishdan qo'rqmayman. Tejamkorlik — xariddan voz kechish emas, balki xarajatlarga oqilona yondashuv."
+      ]
+    },
+    questions: [
+      "Muallif ilgari qanday xarid qilgan?",
+      "Endi xarid qilishdan oldin nima qiladi?",
+      "Onlayn xarid unga nima uchun qulay?",
+      "Sotuvchi haqida qanday holat aytilgan?",
+      "Muallifning fikricha, tejamkorlik nima?"
+    ]
+  },
+
+  shahar: {
+    title: "Shahar hayoti",
+    words: [
+      ["shahar hayoti","городская жизнь","city life","Shahar hayoti qiziq.","Городская жизнь интересна.","City life is interesting."],
+      ["tirbandlik","пробка","traffic jam","Yo'lda tirbandlik bor.","На дороге пробка.","There is a traffic jam."],
+      ["jamoat transporti","общественный транспорт","public transport","Jamoat transportida boraman.","Я езжу на общественном транспорте.","I travel by public transport."],
+      ["bino","здание","building","Baland bino ko'rdim.","Я увидел высокое здание.","I saw a tall building."],
+      ["maydon","площадь","square","Maydonda odam ko'p.","На площади много людей.","There are many people on the square."],
+      ["tezlik","темп (жизни)","pace (of life)","Hayot tezligi yuqori.","Темп жизни высокий.","The pace of life is high."],
+      ["qulaylik","удобство","convenience","Bu juda qulay.","Это очень удобно.","This is very convenient."],
+      ["shovqin","шум","noise","Ko'chada shovqin bor.","На улице есть шум.","There is noise on the street."],
+      ["muhit","атмосфера","atmosphere","Muhit yoqimli.","Атмосфера приятная.","The atmosphere is pleasant."],
+      ["rivojlangan infratuzilma","развитая инфраструктура","developed infrastructure","Infratuzilma rivojlangan.","Инфраструктура развитая.","The infrastructure is developed."],
+      ["band bo'lmoq","быть занятым","to be busy","Men bugun bandman.","Я сегодня занят.","I am busy today."],
+      ["dam olish maskani","место отдыха","recreation place","Yaqinda dam olish maskani bor.","Рядом есть место отдыха.","There is a recreation place nearby."],
+      ["ko'chib o'tmoq","переезжать","to move (relocate)","Shaharga ko'chib o'tdim.","Я переехал в город.","I moved to the city."],
+      ["qulay joylashuv","удобное расположение","convenient location","Uy qulay joylashgan.","Дом удобно расположен.","The house is conveniently located."],
+      ["shahar markazi","центр города","city center","Markazga bordim.","Я поехал в центр.","I went to the city center."]
+    ],
+    story: {
+      title: "Ритм большого города",
+      pairsRu: [
+        "Пять лет назад я переехал жить в большой город, потому что там больше возможностей для работы и учёбы. Городская жизнь оказалась совсем не такой, как я представлял.",
+        "Сначала меня удивлял быстрый темп жизни и постоянный шум на улицах. Пробки по утрам и вечерам стали обычным делом.",
+        "Со временем я привык пользоваться общественным транспортом и оценил развитую инфраструктуру города. Удобное расположение магазинов и мест отдыха облегчает повседневную жизнь.",
+        "Я часто бываю в центре города, где много высоких зданий и просторных площадей. Атмосфера там всегда энергичная, хотя иногда немного утомляет.",
+        "Несмотря на суету, я нахожу время для отдыха в тихих местах города. Городская жизнь научила меня ценить и удобство, и моменты спокойствия."
+      ],
+      pairsUz: [
+        "Besh yil oldin katta shaharga ko'chib o'tdim, chunki u yerda ish va o'qish uchun ko'proq imkoniyat bor. Shahar hayoti men tasavvur qilganimdan butunlay boshqacha bo'lib chiqdi.",
+        "Avvaliga hayotning tez sur'ati va ko'chalardagi doimiy shovqin meni hayratga solardi. Ertalab va kechqurun tirbandlik odatiy holga aylandi.",
+        "Vaqt o'tishi bilan jamoat transportidan foydalanishga o'rgandim va shaharning rivojlangan infratuzilmasini qadrladim. Do'konlar va dam olish maskanlarining qulay joylashuvi kundalik hayotni yengillashtiradi.",
+        "Men tez-tez shahar markazida bo'laman, u yerda baland binolar va keng maydonlar ko'p. Muhit har doim jonli, garchi ba'zan biroz charchatsa ham.",
+        "Tashvishlarga qaramay, shaharning tinch joylarida dam olish uchun vaqt topaman. Shahar hayoti menga ham qulaylikni, ham osoyishtalik lahzalarini qadrlashni o'rgatdi."
+      ]
+    },
+    questions: [
+      "Muallif nima uchun katta shaharga ko'chib o'tgan?",
+      "Uni avvaliga nima hayratga solgan?",
+      "Vaqt o'tishi bilan u nimaga o'rgangan?",
+      "Shahar markazida muhit qanday?",
+      "Muallif shahar hayotidan nimani o'rgangan?"
+    ]
+  },
+
+  qishloq: {
+    title: "Qishloq hayoti",
+    words: [
+      ["qishloq hayoti","сельская жизнь","village life","Qishloq hayoti tinch.","Сельская жизнь спокойная.","Village life is calm."],
+      ["dala","поле","field","Dalada ishladim.","Я работал в поле.","I worked in the field."],
+      ["hosil yig'ish","сбор урожая","harvest","Hosil yig'ish boshlandi.","Начался сбор урожая.","The harvest began."],
+      ["tabiat bilan uyg'unlik","гармония с природой","harmony with nature","Tabiat bilan uyg'unlikda yashayman.","Я живу в гармонии с природой.","I live in harmony with nature."],
+      ["sokinlik","тишина","quiet","Qishloqda sokinlik bor.","В деревне тишина.","There is quiet in the village."],
+      ["mehnatkashlik","трудолюбие","hard work","Uning mehnatkashligi katta.","Его трудолюбие велико.","His hard work is great."],
+      ["chorvachilik","животноводство","animal husbandry","Chorvachilik bilan shug'ullanadi.","Он занимается животноводством.","He is engaged in animal husbandry."],
+      ["toza havo","чистый воздух","fresh air","Bu yerda toza havo bor.","Здесь чистый воздух.","There is fresh air here."],
+      ["qo'shnichilik","соседство","neighborliness","Yaxshi qo'shnichilik bor.","Есть хорошее соседство.","There is good neighborliness."],
+      ["yer bilan ishlamoq","работать на земле","to work the land","Yer bilan ishladim.","Я работал на земле.","I worked the land."],
+      ["ekin ekmoq","сажать урожай","to plant crops","Ekin ekdim.","Я посадил урожай.","I planted crops."],
+      ["an'anaviy turmush","традиционный быт","traditional life","An'anaviy turmush saqlangan.","Традиционный быт сохранён.","The traditional way of life is preserved."],
+      ["oddiylik","простота","simplicity","Oddiylikni qadrlayman.","Я ценю простоту.","I value simplicity."],
+      ["dam olish","отдых","rest","Yaxshi dam oldim.","Я хорошо отдохнул.","I rested well."],
+      ["mustahkam qo'shnichilik aloqalari","крепкие соседские связи","strong neighborly ties","Bizda mustahkam aloqalar bor.","У нас крепкие связи.","We have strong ties."]
+    ],
+    story: {
+      title: "Простая сельская жизнь",
+      pairsRu: [
+        "Каждое лето я езжу в деревню к бабушке, потому что там я чувствую настоящую гармонию с природой. Сельская жизнь сильно отличается от городской суеты.",
+        "Утром я часто выхожу в поле и помогаю с работой на земле. Труд на свежем воздухе кажется мне более честным и осмысленным, чем офисная работа.",
+        "Мне нравится тишина деревни и крепкие соседские связи между жителями. Здесь все знают друг друга и всегда готовы помочь.",
+        "Осенью особенно интересно наблюдать за сбором урожая. Трудолюбие местных жителей вызывает у меня искреннее уважение.",
+        "Традиционный быт деревни учит простоте и цените маленьких вещей. После такого отдыха я возвращаюсь в город с новыми силами."
+      ],
+      pairsUz: [
+        "Har yozda buvimning oldiga, qishloqqa boraman, chunki u yerda tabiat bilan haqiqiy uyg'unlikni his qilaman. Qishloq hayoti shahardagi tashvishlardan juda farq qiladi.",
+        "Ertalab ko'pincha dalaga chiqib, yer bilan ishlashda yordam beraman. Toza havoda mehnat qilish menga ofis ishidan ko'ra samimiyroq va mazmunliroq tuyuladi.",
+        "Menga qishloqning sokinligi va aholi o'rtasidagi mustahkam qo'shnichilik aloqalari yoqadi. Bu yerda hamma bir-birini taniydi va doim yordamga tayyor.",
+        "Kuzda hosil yig'ishni kuzatish ayniqsa qiziq. Mahalliy aholining mehnatkashligi menda haqiqiy hurmat uyg'otadi.",
+        "Qishloqning an'anaviy turmushi oddiylikka va kichik narsalarni qadrlashga o'rgatadi. Shunday dam olishdan so'ng shaharga yangi kuch bilan qaytaman."
+      ]
+    },
+    questions: [
+      "Muallif nima uchun har yozda qishloqqa boradi?",
+      "U ertalab nima qiladi?",
+      "Muallifga qishloqda nima yoqadi?",
+      "Kuzda nimani kuzatish qiziq?",
+      "Qishloqning an'anaviy turmushi nimaga o'rgatadi?"
+    ]
+  },
+
+  dostlik: {
+    title: "Do'stlik",
+    words: [
+      ["do'stlik","дружба","friendship","Do'stlik qadrli.","Дружба ценна.","Friendship is valuable."],
+      ["ishonch bildirmoq","доверять","to trust","Unga ishonaman.","Я ему доверяю.","I trust him."],
+      ["yordamga muhtoj bo'lmoq","нуждаться в помощи","to need help","Yordamga muhtoj edim.","Я нуждался в помощи.","I needed help."],
+      ["sodiqlik","верность","loyalty","Uning sodiqligi katta.","Его верность велика.","His loyalty is great."],
+      ["birga vaqt o'tkazmoq","проводить время вместе","to spend time together","Birga vaqt o'tkazdik.","Мы провели время вместе.","We spent time together."],
+      ["tushunishga harakat qilmoq","стараться понять","to try to understand","Uni tushunishga harakat qildim.","Я старался его понять.","I tried to understand him."],
+      ["qadrdon do'st","близкий друг","close friend","U mening qadrdon do'stim.","Он мой близкий друг.","He is my close friend."],
+      ["kelishmovchilik","разногласие","disagreement","Kelishmovchilik yuzaga keldi.","Возникло разногласие.","A disagreement arose."],
+      ["yarashmoq","мириться","to reconcile","Biz yarashdik.","Мы помирились.","We reconciled."],
+      ["qo'llab-quvvatlamoq","поддерживать","to support","Meni qo'llab-quvvatladi.","Он меня поддержал.","He supported me."],
+      ["samimiylik","искренность","sincerity","Uning samimiyligi yoqadi.","Мне нравится его искренность.","I like his sincerity."],
+      ["sirini saqlamoq","хранить секрет","to keep a secret","Sirimni saqladi.","Он хранил мой секрет.","He kept my secret."],
+      ["munosabatni mustahkamlamoq","укреплять отношения","to strengthen a relationship","Munosabatni mustahkamladik.","Мы укрепили отношения.","We strengthened the relationship."],
+      ["e'tiborli bo'lmoq","быть внимательным","to be attentive","U menga e'tiborli.","Он ко мне внимателен.","He is attentive to me."],
+      ["do'stona munosabat","дружеские отношения","friendly relations","Bizda do'stona munosabat bor.","У нас дружеские отношения.","We have friendly relations."]
+    ],
+    story: {
+      title: "Настоящая дружба",
+      pairsRu: [
+        "У меня есть близкий друг, с которым мы знакомы уже десять лет. За это время наша дружба только окрепла.",
+        "Мы всегда стараемся проводить время вместе, даже когда очень заняты. Верность и искренность — вот что делает наши отношения крепкими.",
+        "Однажды между нами возникло серьёзное разногласие, но благодаря взаимному желанию понять друг друга мы быстро помирились.",
+        "Настоящий друг умеет хранить секрет и поддерживать в трудные моменты. Когда мне нужна была помощь, он всегда оказывался рядом.",
+        "Я стараюсь быть внимательным к близким людям и укреплять дружеские отношения не словами, а поступками. Настоящая дружба проверяется временем."
+      ],
+      pairsUz: [
+        "Mening o'n yildan beri tanish bo'lgan qadrdon do'stim bor. Shu vaqt ichida bizning do'stligimiz faqat mustahkamlanib bordi.",
+        "Biz doim band bo'lsak ham birga vaqt o'tkazishga harakat qilamiz. Sodiqlik va samimiylik — bizning munosabatimizni mustahkam qiladigan narsa.",
+        "Bir marta bizning o'rtamizda jiddiy kelishmovchilik yuzaga keldi, lekin bir-birimizni tushunishga bo'lgan o'zaro istak tufayli tezda yarashdik.",
+        "Haqiqiy do'st sirni saqlay oladi va qiyin damlarda qo'llab-quvvatlaydi. Yordamga muhtoj bo'lganimda, u har doim yonimda bo'ldi.",
+        "Men yaqinlarimga e'tiborli bo'lishga va do'stona munosabatlarni so'z bilan emas, ish bilan mustahkamlashga harakat qilaman. Haqiqiy do'stlik vaqt bilan sinaladi."
+      ]
+    },
+    questions: [
+      "Muallifning qadrdon do'sti bilan qancha vaqtdan beri tanish?",
+      "Ularning munosabatini nima mustahkam qiladi?",
+      "Ular o'rtasida qanday voqea yuz bergan?",
+      "Haqiqiy do'st qanday bo'ladi?",
+      "Muallif do'stona munosabatlarni qanday mustahkamlashga harakat qiladi?"
+    ]
+  },
+
+  vaqt: {
+    title: "Vaqtni boshqarish",
+    words: [
+      ["vaqtni rejalashtirmoq","планировать время","to plan time","Vaqtimni rejalashtiraman.","Я планирую своё время.","I plan my time."],
+      ["ustuvorlik bermoq","отдавать приоритет","to prioritize","Ishga ustuvorlik berdim.","Я отдал приоритет работе.","I prioritized work."],
+      ["muddat","срок","deadline","Muddatga ulgurdim.","Я успел к сроку.","I made the deadline."],
+      ["samaradorlik","эффективность","efficiency","Samaradorligim oshdi.","Моя эффективность выросла.","My efficiency increased."],
+      ["vazifa bajarmoq","выполнять задачу","to complete a task","Vazifani bajardim.","Я выполнил задачу.","I completed the task."],
+      ["kechiktirmoq","откладывать","to postpone","Ishni kechiktirdim.","Я отложил дело.","I postponed the task."],
+      ["intizom","дисциплина","discipline","Intizom muhim.","Дисциплина важна.","Discipline is important."],
+      ["kun tartibi","распорядок дня","daily routine","Kun tartibimga rioya qilaman.","Я соблюдаю распорядок дня.","I follow my daily routine."],
+      ["diqqatni jamlamoq","концентрироваться","to concentrate","Diqqatimni jamladim.","Я сконцентрировался.","I concentrated."],
+      ["vaqtni behuda sarflamoq","тратить время впустую","to waste time","Vaqtni behuda sarfladim.","Я потратил время впустую.","I wasted time."],
+      ["maqsad belgilamoq","определять цель","to set a goal","Aniq maqsad belgiladim.","Я определил чёткую цель.","I set a clear goal."],
+      ["ish yukini taqsimlamoq","распределять нагрузку","to distribute workload","Yukni taqsimladim.","Я распределил нагрузку.","I distributed the workload."],
+      ["muvaffaqiyatli bajarmoq","успешно выполнять","to successfully complete","Vazifani muvaffaqiyatli bajardim.","Я успешно выполнил задачу.","I successfully completed the task."],
+      ["tartib","порядок","order","Ishlarimda tartib bor.","В моих делах есть порядок.","There is order in my affairs."],
+      ["ortiqcha ish","лишняя работа","extra work","Ortiqcha ish olmadim.","Я не взял лишнюю работу.","I didn't take on extra work."]
+    ],
+    story: {
+      title: "Управление временем",
+      pairsRu: [
+        "Раньше я часто откладывал важные дела на потом и в итоге тратил время впустую. Из-за этого я почти всегда не успевал к сроку.",
+        "Постепенно я понял, что нужна дисциплина и чёткий распорядок дня. Я начал планировать время заранее и отдавать приоритет самым важным задачам.",
+        "Теперь я стараюсь концентрироваться на одном деле, а не распылять внимание. Это заметно повысило мою эффективность.",
+        "Я также научился правильно распределять нагрузку, чтобы не брать на себя лишнюю работу. Порядок в делах помогает мне чувствовать себя спокойнее.",
+        "Благодаря этим изменениям я успешно выполняю задачи вовремя. Умение управлять временем оказалось одним из самых полезных навыков в жизни."
+      ],
+      pairsUz: [
+        "Ilgari muhim ishlarni tez-tez keyinga surar edim va oxir-oqibat vaqtni behuda sarflardim. Shu tufayli deyarli har doim muddatga ulgurmasdim.",
+        "Asta-sekin intizom va aniq kun tartibi kerakligini tushundim. Vaqtni oldindan rejalashtira boshladim va eng muhim vazifalarga ustuvorlik berdim.",
+        "Endi diqqatimni tarqatib emas, bitta ishga jamlashga harakat qilaman. Bu mening samaradorligimni sezilarli darajada oshirdi.",
+        "Shuningdek, ortiqcha ish olib qolmaslik uchun ish yukini to'g'ri taqsimlashni o'rgandim. Ishlarda tartib bo'lishi o'zimni tinchroq his qilishimga yordam beradi.",
+        "Shu o'zgarishlar tufayli vazifalarni o'z vaqtida muvaffaqiyatli bajaraman. Vaqtni boshqara olish hayotdagi eng foydali ko'nikmalardan biri bo'lib chiqdi."
+      ]
+    },
+    questions: [
+      "Muallif ilgari qanday muammoga duch kelgan?",
+      "U qanday o'zgarish kiritgan?",
+      "Endi u nimaga harakat qiladi?",
+      "Ish yukini qanday taqsimlashni o'rgangan?",
+      "Muallifning fikricha, vaqtni boshqarish nima uchun foydali?"
+    ]
+  },
+
+  internet: {
+    title: "Internet va ijtimoiy tarmoqlar",
+    words: [
+      ["ijtimoiy tarmoq","социальная сеть","social network","Ijtimoiy tarmoqda faolman.","Я активен в социальной сети.","I am active on social media."],
+      ["ma'lumot almashmoq","обмениваться информацией","to exchange information","Ma'lumot almashdik.","Мы обменялись информацией.","We exchanged information."],
+      ["obunachi","подписчик","subscriber","Ko'p obunachim bor.","У меня много подписчиков.","I have many subscribers."],
+      ["kontent yaratmoq","создавать контент","to create content","Kontent yarataman.","Я создаю контент.","I create content."],
+      ["bog'lanmoq","связываться","to get in touch","Do'stim bilan bog'landim.","Я связался с другом.","I got in touch with my friend."],
+      ["shaxsiy hayot","личная жизнь","personal life","Shaxsiy hayotimni himoya qilaman.","Я защищаю свою личную жизнь.","I protect my personal life."],
+      ["onlayn muloqot","онлайн-общение","online communication","Onlayn muloqot qilamiz.","Мы общаемся онлайн.","We communicate online."],
+      ["xabardor bo'lmoq","быть в курсе","to be informed","Yangiliklardan xabardorman.","Я в курсе новостей.","I am informed about the news."],
+      ["e'tiborni jalb qilmoq","привлекать внимание","to attract attention","Bu e'tiborni jalb qildi.","Это привлекло внимание.","This attracted attention."],
+      ["ta'sir o'tkazmoq","влиять","to influence","Bu menga ta'sir o'tkazdi.","Это повлияло на меня.","This influenced me."],
+      ["vaqtni cheklamoq","ограничивать время","to limit time","Vaqtni cheklayman.","Я ограничиваю время.","I limit my time."],
+      ["tanqidiy fikrlamoq","критически мыслить","to think critically","Tanqidiy fikrlashga harakat qilaman.","Я стараюсь мыслить критически.","I try to think critically."],
+      ["ishonchli manba","надёжный источник","reliable source","Ishonchli manbadan oldim.","Я взял из надёжного источника.","I got it from a reliable source."],
+      ["tarmoqda faol bo'lmoq","быть активным в сети","to be active online","Tarmoqda faolman.","Я активен в сети.","I am active online."],
+      ["shaxsiy ma'lumot","личная информация","personal information","Shaxsiy ma'lumotni saqlayman.","Я храню личную информацию.","I keep my personal information."]
+    ],
+    story: {
+      title: "Жизнь в сети",
+      pairsRu: [
+        "Социальные сети занимают важное место в жизни многих людей, и я не исключение. Каждый день я захожу туда, чтобы быть в курсе новостей и общаться с друзьями.",
+        "Со временем у меня появилось много подписчиков, потому что я начал создавать интересный контент. Однако это также научило меня быть внимательным к тому, что я публикую.",
+        "Иногда трудно ограничивать время в сети, ведь она постоянно привлекает внимание новыми уведомлениями. Я стараюсь не тратить слишком много часов на онлайн-общение.",
+        "Я также понял, как важно критически мыслить и проверять, является ли источник надёжным. Не вся информация в интернете правдива.",
+        "Кроме того, я стал более осторожным с личной информацией и личной жизнью в сети. Социальные сети полезны, если использовать их разумно."
+      ],
+      pairsUz: [
+        "Ijtimoiy tarmoqlar ko'p odamlar hayotida muhim o'rin egallaydi, men ham bundan mustasno emasman. Har kuni yangiliklardan xabardor bo'lish va do'stlar bilan muloqot qilish uchun u yerga kiraman.",
+        "Vaqt o'tishi bilan menda ko'p obunachi paydo bo'ldi, chunki qiziqarli kontent yarata boshladim. Ammo bu meni nima e'lon qilishimga ham ehtiyotkorroq bo'lishga o'rgatdi.",
+        "Ba'zan tarmoqda vaqtni cheklash qiyin, chunki u doimo yangi bildirishnomalar bilan e'tiborni jalb qiladi. Onlayn muloqotga juda ko'p soat sarflamaslikka harakat qilaman.",
+        "Shuningdek, tanqidiy fikrlash va manbaning ishonchli ekanligini tekshirish qanchalik muhimligini tushundim. Internetdagi barcha ma'lumot ham to'g'ri emas.",
+        "Bundan tashqari, shaxsiy ma'lumot va shaxsiy hayot borasida tarmoqda ehtiyotkorroq bo'la boshladim. Ijtimoiy tarmoqlar oqilona foydalanilsa, foydali bo'ladi."
+      ]
+    },
+    questions: [
+      "Ijtimoiy tarmoqlar muallif hayotida qanday o'rin egallaydi?",
+      "Muallifga nega ko'p obunachi paydo bo'lgan?",
+      "Vaqtni cheklash nima uchun qiyin?",
+      "Muallif nimani tekshirishni o'rgangan?",
+      "Muallif shaxsiy ma'lumotga qanday munosabatda?"
+    ]
+  },
+
+  transport: {
+    title: "Transport",
+    words: [
+      ["transport vositasi","транспортное средство","vehicle","Yangi transport vositasi oldim.","Я купил новое транспортное средство.","I bought a new vehicle."],
+      ["haydovchi","водитель","driver","Haydovchi ehtiyotkor edi.","Водитель был осторожен.","The driver was careful."],
+      ["yo'lovchi","пассажир","passenger","Avtobusda yo'lovchi ko'p edi.","В автобусе было много пассажиров.","There were many passengers on the bus."],
+      ["jamoat transporti","общественный транспорт","public transport","Jamoat transportidan foydalanaman.","Я пользуюсь общественным транспортом.","I use public transport."],
+      ["metro","метро","metro","Metroda bordim.","Я поехал на метро.","I went by metro."],
+      ["avtobus bekati","автобусная остановка","bus stop","Avtobus bekatida kutdim.","Я ждал на автобусной остановке.","I waited at the bus stop."],
+      ["yo'l harakati qoidalari","правила дорожного движения","traffic rules","Qoidalarga rioya qildim.","Я соблюдал правила.","I followed the rules."],
+      ["tirbandlik","пробка","traffic jam","Tirbandlikda qoldim.","Я застрял в пробке.","I got stuck in traffic."],
+      ["chipta sotib olmoq","покупать билет","to buy a ticket","Chipta sotib oldim.","Я купил билет.","I bought a ticket."],
+      ["tezkor yetib bormoq","быстро добираться","to get there quickly","Tezkor yetib bordim.","Я быстро добрался.","I got there quickly."],
+      ["mashina haydamoq","водить машину","to drive a car","Mashina haydayman.","Я вожу машину.","I drive a car."],
+      ["yo'l xavfsizligi","безопасность на дороге","road safety","Yo'l xavfsizligi muhim.","Безопасность на дороге важна.","Road safety is important."],
+      ["qulay marshrut","удобный маршрут","convenient route","Qulay marshrut tanladim.","Я выбрал удобный маршрут.","I chose a convenient route."],
+      ["yoqilg'i","топливо","fuel","Yoqilg'i quydim.","Я заправил топливо.","I filled up fuel."],
+      ["ekologik toza transport","экологичный транспорт","eco-friendly transport","Ekologik toza transport tanladim.","Я выбрал экологичный транспорт.","I chose eco-friendly transport."]
+    ],
+    story: {
+      title: "На пути каждый день",
+      pairsRu: [
+        "Каждый день я добираюсь на работу на общественном транспорте, потому что это удобнее, чем стоять в пробках на машине.",
+        "Утром на автобусной остановке всегда много пассажиров. Иногда приходится ждать долго, но метро обычно позволяет добраться быстро.",
+        "Когда я вожу машину сам, я стараюсь строго соблюдать правила дорожного движения. Безопасность на дороге важнее, чем скорость.",
+        "В последнее время я замечаю всё больше экологичного транспорта в городе. Это радует, потому что меньше топлива используется впустую.",
+        "Для меня важно найти удобный маршрут и не тратить лишнее время. Хороший водитель всегда думает не только о себе, но и о других пассажирах."
+      ],
+      pairsUz: [
+        "Har kuni ishga jamoat transportida boraman, chunki bu mashinada tirbandlikda turishdan qulayroq.",
+        "Ertalab avtobus bekatida doim yo'lovchilar ko'p bo'ladi. Ba'zan uzoq kutishga to'g'ri keladi, lekin metro odatda tezkor yetib borishga imkon beradi.",
+        "O'zim mashina haydaganimda, yo'l harakati qoidalariga qat'iy rioya qilishga harakat qilaman. Yo'l xavfsizligi tezlikdan muhimroq.",
+        "So'nggi paytlarda shaharda ekologik toza transport ko'payib borayotganini payqayapman. Bu meni xursand qiladi, chunki kamroq yoqilg'i behuda sarflanadi.",
+        "Men uchun qulay marshrut topish va ortiqcha vaqt sarflamaslik muhim. Yaxshi haydovchi doim nafaqat o'zi, balki boshqa yo'lovchilar haqida ham o'ylaydi."
+      ]
+    },
+    questions: [
+      "Muallif ishga qanday boradi?",
+      "Ertalab avtobus bekatida ahvol qanday?",
+      "Muallif mashina haydaganda nimaga rioya qiladi?",
+      "So'nggi paytlarda shaharda nima ko'paygan?",
+      "Muallif uchun nima muhim?"
+    ]
+  },
+
+  tabiat: {
+    title: "Tabiat",
+    words: [
+      ["tabiat","природа","nature","Tabiatni sevaman.","Я люблю природу.","I love nature."],
+      ["o'rmon","лес","forest","O'rmonda sayr qildim.","Я гулял в лесу.","I walked in the forest."],
+      ["daryo","река","river","Daryo bo'yida o'tirdim.","Я сидел у реки.","I sat by the river."],
+      ["tog'","гора","mountain","Tog'ga chiqdim.","Я поднялся на гору.","I climbed the mountain."],
+      ["sayr qilmoq","гулять","to walk/stroll","Bog'da sayr qildim.","Я гулял в парке.","I strolled in the park."],
+      ["sof havo","свежий воздух","fresh air","Sof havodan bahramand bo'ldim.","Я насладился свежим воздухом.","I enjoyed the fresh air."],
+      ["jonivor","животное","animal","Yovvoyi jonivor ko'rdim.","Я увидел дикое животное.","I saw a wild animal."],
+      ["o'simlik dunyosi","растительный мир","plant world","O'simlik dunyosi boy.","Растительный мир богат.","The plant world is rich."],
+      ["manzara","пейзаж","landscape","Manzara ajoyib edi.","Пейзаж был прекрасен.","The landscape was beautiful."],
+      ["tabiatni asrash","беречь природу","to protect nature","Tabiatni asrashimiz kerak.","Мы должны беречь природу.","We must protect nature."],
+      ["ekotizim","экосистема","ecosystem","Ekotizim buzilmoqda.","Экосистема разрушается.","The ecosystem is being destroyed."],
+      ["hayvonot dunyosi","животный мир","animal world","Hayvonot dunyosi xilma-xil.","Животный мир разнообразен.","The animal world is diverse."],
+      ["sokin joy","тихое место","quiet place","Sokin joyni topdim.","Я нашёл тихое место.","I found a quiet place."],
+      ["go'zallik","красота","beauty","Uning go'zalligi ajoyib.","Его красота прекрасна.","Its beauty is wonderful."],
+      ["tabiatga yaqinlashmoq","приближаться к природе","to get closer to nature","Tabiatga yaqinlashdim.","Я приблизился к природе.","I got closer to nature."]
+    ],
+    story: {
+      title: "Красота природы",
+      pairsRu: [
+        "Каждые выходные я стараюсь выбираться на природу, потому что городская суета сильно утомляет. Прогулка в лесу помогает мне восстановить силы.",
+        "В прошлом месяце я поднялся на гору и был поражён красотой открывшегося пейзажа. Свежий воздух там совсем другой, чем в городе.",
+        "Мне нравится наблюдать за животным и растительным миром: как звери живут в своей экосистеме, не завися от человека.",
+        "Иногда я сижу у реки в тихом месте и просто слушаю звуки природы. Это лучший способ отдохнуть от шума.",
+        "Я считаю, что беречь природу — обязанность каждого человека. Только приближаясь к природе, мы по-настоящему понимаем её ценность."
+      ],
+      pairsUz: [
+        "Har dam olish kunlarida tabiatga chiqishga harakat qilaman, chunki shahar tashvishlari juda charchatadi. O'rmonda sayr qilish kuch tiklashimga yordam beradi.",
+        "O'tgan oy tog'ga chiqdim va ochilgan manzaraning go'zalligidan hayratda qoldim. U yerdagi sof havo shahardagidan butunlay boshqacha.",
+        "Menga hayvonot va o'simlik dunyosini kuzatish yoqadi: jonivorlar inson bog'liq bo'lmagan holda o'z ekotizimida qanday yashashini.",
+        "Ba'zan daryo bo'yidagi sokin joyda o'tirib, shunchaki tabiat tovushlarini tinglayman. Bu shovqindan dam olishning eng yaxshi usuli.",
+        "Menimcha, tabiatni asrash — har bir insonning burchi. Faqat tabiatga yaqinlashib, uning qadrini haqiqatan tushunamiz."
+      ]
+    },
+    questions: [
+      "Muallif dam olish kunlarida nima qiladi?",
+      "Tog'ga chiqqanida u nimani ko'rgan?",
+      "Muallifga nimani kuzatish yoqadi?",
+      "Daryo bo'yida u nima qiladi?",
+      "Muallifning fikricha, tabiatni asrash kimning burchi?"
+    ]
+  },
+
+  bayramlar: {
+    title: "Bayramlar va urf-odatlar",
+    words: [
+      ["bayram nishonlamoq","отмечать праздник","to celebrate a holiday","Bayramni nishonladik.","Мы отметили праздник.","We celebrated the holiday."],
+      ["urf-odat","обычай","custom","Bu qadimiy urf-odat.","Это древний обычай.","This is an ancient custom."],
+      ["marosim","обряд/церемония","ceremony","Marosim o'tkazildi.","Прошла церемония.","A ceremony took place."],
+      ["tabriklamoq","поздравлять","to congratulate","Uni tabrikladim.","Я его поздравил.","I congratulated him."],
+      ["sovg'a tayyorlamoq","готовить подарок","to prepare a gift","Sovg'a tayyorladim.","Я подготовил подарок.","I prepared a gift."],
+      ["dasturxon yozmoq","накрывать стол","to set the table","Dasturxon yozdik.","Мы накрыли стол.","We set the table."],
+      ["mehmon chaqirmoq","приглашать гостей","to invite guests","Mehmon chaqirdik.","Мы пригласили гостей.","We invited guests."],
+      ["an'ana","традиция","tradition","Bu bizning an'anamiz.","Это наша традиция.","This is our tradition."],
+      ["bayramona kayfiyat","праздничное настроение","festive mood","Bayramona kayfiyat bor edi.","Было праздничное настроение.","There was a festive mood."],
+      ["qadriyat","ценность","value","Bu muhim qadriyat.","Это важная ценность.","This is an important value."],
+      ["milliy bayram","национальный праздник","national holiday","Milliy bayramni nishonladik.","Мы отметили национальный праздник.","We celebrated the national holiday."],
+      ["avloddan-avlodga o'tmoq","передаваться из поколения в поколение","to be passed down","An'ana avloddan-avlodga o'tadi.","Традиция передаётся из поколения в поколение.","The tradition is passed down through generations."],
+      ["tantana","торжество","celebration","Katta tantana bo'ldi.","Было большое торжество.","There was a big celebration."],
+      ["yodgorlik","сувенир","memento","Yodgorlik oldim.","Я взял сувенир.","I took a memento."],
+      ["birlashtiruvchi kuch","объединяющая сила","unifying force","Bu birlashtiruvchi kuch.","Это объединяющая сила.","This is a unifying force."]
+    ],
+    story: {
+      title: "Праздники, которые нас объединяют",
+      pairsRu: [
+        "В нашей семье принято отмечать все важные праздники вместе, потому что это укрепляет отношения между родственниками. Каждый национальный праздник имеет свою историю.",
+        "Перед торжеством мы обычно накрываем стол и приглашаем гостей. Атмосфера всегда наполнена праздничным настроением.",
+        "Мне особенно нравятся старинные обычаи и обряды, которые передаются из поколения в поколение. Они помогают сохранить нашу культуру.",
+        "Перед праздником я стараюсь подготовить подарок для близких и поздравить их искренними словами. Маленький сувенир иногда значит больше, чем дорогая вещь.",
+        "Я считаю, что праздники — это объединяющая сила для семьи и общества. Традиции напоминают нам о наших ценностях."
+      ],
+      pairsUz: [
+        "Bizning oilamizda barcha muhim bayramlarni birgalikda nishonlash odat tusiga kirgan, chunki bu qarindoshlar o'rtasidagi munosabatlarni mustahkamlaydi. Har bir milliy bayramning o'z tarixi bor.",
+        "Tantanadan oldin odatda dasturxon yozamiz va mehmon chaqiramiz. Muhit doim bayramona kayfiyat bilan to'lib-toshadi.",
+        "Menga ayniqsa avloddan-avlodga o'tib kelayotgan qadimiy urf-odat va marosimlar yoqadi. Ular bizning madaniyatimizni saqlab qolishga yordam beradi.",
+        "Bayram oldidan yaqinlarim uchun sovg'a tayyorlashga va ularni samimiy so'zlar bilan tabriklashga harakat qilaman. Kichik yodgorlik ba'zan qimmatbaho buyumdan ko'ra ko'proq narsani anglatadi.",
+        "Menimcha, bayramlar oila va jamiyat uchun birlashtiruvchi kuchdir. An'analar bizga qadriyatlarimizni eslatib turadi."
+      ]
+    },
+    questions: [
+      "Muallifning oilasida bayramlarni qanday nishonlash odat?",
+      "Tantanadan oldin nima qilishadi?",
+      "Muallifga qanday urf-odatlar yoqadi?",
+      "Bayram oldidan muallif nima qiladi?",
+      "Muallifning fikricha, bayramlar nima uchun muhim?"
+    ]
+  },
+
+  ishmuloqot: {
+    title: "Ish joyida muloqot",
+    words: [
+      ["hamkasb","коллега","colleague","Hamkasbim yordam berdi.","Коллега помог.","My colleague helped."],
+      ["muloqot qilmoq","общаться","to communicate","Ular bilan muloqot qildim.","Я общался с ними.","I communicated with them."],
+      ["fikr bildirmoq","высказывать мнение","to express an opinion","Fikrimni bildirdim.","Я высказал своё мнение.","I expressed my opinion."],
+      ["topshiriq bermoq","давать задание","to give a task","Rahbar topshiriq berdi.","Руководитель дал задание.","The manager gave a task."],
+      ["hisobot tayyorlamoq","готовить отчёт","to prepare a report","Hisobot tayyorladim.","Я подготовил отчёт.","I prepared a report."],
+      ["jamoada ishlamoq","работать в команде","to work in a team","Jamoada ishlayman.","Я работаю в команде.","I work in a team."],
+      ["muzokara olib bormoq","вести переговоры","to conduct negotiations","Muzokara olib bordik.","Мы вели переговоры.","We conducted negotiations."],
+      ["e'tiroz bildirmoq","возражать","to object","U e'tiroz bildirdi.","Он возразил.","He objected."],
+      ["tushuntirish bermoq","давать объяснение","to give an explanation","Tushuntirish berdim.","Я дал объяснение.","I gave an explanation."],
+      ["rahbar","руководитель","manager","Rahbar bilan gaplashdim.","Я поговорил с руководителем.","I talked to the manager."],
+      ["professional munosabat","профессиональные отношения","professional relations","Professional munosabat muhim.","Профессиональные отношения важны.","Professional relations are important."],
+      ["muammoni hal qilmoq","решать проблему","to solve a problem","Muammoni hal qildik.","Мы решили проблему.","We solved the problem."],
+      ["natijani taqdim etmoq","представлять результат","to present a result","Natijani taqdim etdim.","Я представил результат.","I presented the result."],
+      ["fikr almashmoq","обмениваться мнениями","to exchange opinions","Fikr almashdik.","Мы обменялись мнениями.","We exchanged opinions."],
+      ["hurmatli munosabat","уважительное отношение","respectful attitude","Hurmatli munosabat bo'ldi.","Было уважительное отношение.","There was a respectful attitude."]
+    ],
+    story: {
+      title: "Общение в коллективе",
+      pairsRu: [
+        "На работе я каждый день общаюсь с коллегами по разным вопросам. Хорошая коммуникация помогает избежать многих недоразумений.",
+        "Когда руководитель даёт задание, я стараюсь сразу задавать вопросы, если что-то непонятно, вместо того чтобы молчать.",
+        "Иногда во время переговоров возникают разногласия, и кто-то может возразить. В таких случаях важно уважительное отношение и умение слушать.",
+        "Работая в команде, мы обмениваемся мнениями и вместе решаем возникающие проблемы. Это гораздо эффективнее, чем работать в одиночку.",
+        "После завершения проекта я готовлю отчёт и представляю результат руководителю. Профессиональные отношения строятся на доверии и честности."
+      ],
+      pairsUz: [
+        "Ishda men har kuni hamkasblarim bilan turli masalalar bo'yicha muloqot qilaman. Yaxshi muloqot ko'plab tushunmovchiliklarning oldini oladi.",
+        "Rahbar topshiriq berganida, agar biror narsa tushunarsiz bo'lsa, jim turish o'rniga darhol savol berishga harakat qilaman.",
+        "Ba'zan muzokaralar davomida kelishmovchiliklar yuzaga keladi va kimdir e'tiroz bildirishi mumkin. Bunday holatlarda hurmatli munosabat va tinglay bilish muhim.",
+        "Jamoada ishlayotganda biz fikr almashamiz va yuzaga kelgan muammolarni birgalikda hal qilamiz. Bu yolg'iz ishlashdan ancha samaraliroq.",
+        "Loyiha yakunlangandan so'ng hisobot tayyorlayman va natijani rahbarga taqdim etaman. Professional munosabatlar ishonch va halollik asosida quriladi."
+      ]
+    },
+    questions: [
+      "Muallif ishda har kuni nima qiladi?",
+      "Rahbar topshiriq berganida u nima qiladi?",
+      "Muzokaralar davomida qanday holat yuzaga kelishi mumkin?",
+      "Jamoada ishlash nima uchun samarali?",
+      "Loyiha yakunlangandan so'ng muallif nima qiladi?"
+    ]
+  },
+
+  tadbirkorlik: {
+    title: "Tadbirkorlik",
+    words: [
+      ["biznes yuritmoq","вести бизнес","to run a business","Biznes yuritaman.","Я веду бизнес.","I run a business."],
+      ["g'oya","идея","idea","Yangi g'oya paydo bo'ldi.","Появилась новая идея.","A new idea came up."],
+      ["bozorni tahlil qilmoq","анализировать рынок","to analyze the market","Bozorni tahlil qildim.","Я проанализировал рынок.","I analyzed the market."],
+      ["mijoz jalb qilmoq","привлекать клиентов","to attract clients","Mijoz jalb qildim.","Я привлёк клиентов.","I attracted clients."],
+      ["xavf-xatarni baholamoq","оценивать риск","to assess risk","Xavfni baholadim.","Я оценил риск.","I assessed the risk."],
+      ["sarmoya","инвестиция","investment","Sarmoya kiritdim.","Я вложил инвестицию.","I made an investment."],
+      ["raqobat","конкуренция","competition","Raqobat kuchli.","Конкуренция сильная.","The competition is strong."],
+      ["muvaffaqiyatga erishmoq","добиваться успеха","to achieve success","Muvaffaqiyatga erishdim.","Я добился успеха.","I achieved success."],
+      ["mustaqil qaror qabul qilmoq","принимать самостоятельное решение","to make an independent decision","Mustaqil qaror qabul qildim.","Я принял самостоятельное решение.","I made an independent decision."],
+      ["loyiha ishga tushirmoq","запускать проект","to launch a project","Loyiha ishga tushirdim.","Я запустил проект.","I launched a project."],
+      ["moliyaviy mustaqillik","финансовая независимость","financial independence","Moliyaviy mustaqillikka erishdim.","Я достиг финансовой независимости.","I achieved financial independence."],
+      ["qiyinchilikka duch kelmoq","сталкиваться с трудностью","to encounter difficulty","Qiyinchilikka duch keldim.","Я столкнулся с трудностью.","I encountered a difficulty."],
+      ["tajriba to'plamoq","накапливать опыт","to accumulate experience","Tajriba to'pladim.","Я накопил опыт.","I accumulated experience."],
+      ["buyurtma bajarmoq","выполнять заказ","to fulfill an order","Buyurtma bajardim.","Я выполнил заказ.","I fulfilled the order."],
+      ["rivojlanish strategiyasi","стратегия развития","development strategy","Strategiya ishlab chiqdim.","Я разработал стратегию.","I developed a strategy."]
+    ],
+    story: {
+      title: "Путь предпринимателя",
+      pairsRu: [
+        "Несколько лет назад у меня появилась идея начать собственный бизнес. Сначала я долго анализировал рынок, чтобы понять, что действительно нужно людям.",
+        "Запустить проект оказалось сложнее, чем я думал: пришлось оценивать риск и находить инвестиции. Конкуренция была высокой, и клиентов нужно было привлекать по-новому.",
+        "На первых порах я часто сталкивался с трудностями, но каждая ошибка помогала накапливать опыт. Я научился принимать самостоятельные решения быстро и уверенно.",
+        "Постепенно я разработал чёткую стратегию развития и стал выполнять заказы стабильно. Это принесло не только успех, но и финансовую независимость.",
+        "Сейчас, оглядываясь назад, я понимаю, что предпринимательство — это постоянное обучение. Успеха добивается тот, кто не боится действовать."
+      ],
+      pairsUz: [
+        "Bir necha yil oldin mustaqil biznes boshlash g'oyasi paydo bo'ldi. Avvaliga odamlarga haqiqatan nima kerakligini tushunish uchun uzoq vaqt bozorni tahlil qildim.",
+        "Loyihani ishga tushirish men o'ylaganimdan qiyinroq bo'lib chiqdi: xavf-xatarni baholash va sarmoya topish kerak bo'ldi. Raqobat yuqori edi va mijozlarni yangicha usulda jalb qilish kerak edi.",
+        "Dastlab tez-tez qiyinchiliklarga duch kelardim, lekin har bir xato tajriba to'plashimga yordam berdi. Mustaqil qarorlarni tezda va ishonch bilan qabul qilishni o'rgandim.",
+        "Asta-sekin aniq rivojlanish strategiyasini ishlab chiqdim va buyurtmalarni barqaror bajara boshladim. Bu nafaqat muvaffaqiyat, balki moliyaviy mustaqillik ham olib keldi.",
+        "Hozir ortga qarab, tadbirkorlik — doimiy o'rganish jarayoni ekanligini tushunaman. Muvaffaqiyatga harakat qilishdan qo'rqmagan odam erishadi."
+      ]
+    },
+    questions: [
+      "Muallifga qanday g'oya kelgan?",
+      "Loyihani ishga tushirish qanday qiyinchiliklar bilan bog'liq bo'lgan?",
+      "Dastlab qanday qiyinchiliklarga duch kelgan?",
+      "Nima natijasida moliyaviy mustaqillikka erishgan?",
+      "Muallifning fikricha, tadbirkorlik nima?"
+    ]
+  },
+
+  fan: {
+    title: "Fan",
+    words: [
+      ["tadqiqot olib bormoq","проводить исследование","to conduct research","Tadqiqot olib bordim.","Я провёл исследование.","I conducted research."],
+      ["kashfiyot qilmoq","совершать открытие","to make a discovery","Kashfiyot qildim.","Я совершил открытие.","I made a discovery."],
+      ["ilmiy","научный","scientific","Bu ilmiy maqola.","Это научная статья.","This is a scientific article."],
+      ["gipoteza","гипотеза","hypothesis","Gipoteza ilgari surdim.","Я выдвинул гипотезу.","I proposed a hypothesis."],
+      ["tajriba o'tkazmoq","проводить эксперимент","to conduct an experiment","Tajriba o'tkazdim.","Я провёл эксперимент.","I conducted an experiment."],
+      ["dalil","доказательство","evidence","Dalil topdim.","Я нашёл доказательство.","I found evidence."],
+      ["natijani tahlil qilmoq","анализировать результат","to analyze a result","Natijani tahlil qildim.","Я проанализировал результат.","I analyzed the result."],
+      ["olim","учёный","scientist","U mashhur olim.","Он известный учёный.","He is a famous scientist."],
+      ["yangi texnologiya","новая технология","new technology","Yangi texnologiya yaratdim.","Я создал новую технологию.","I created a new technology."],
+      ["bilim sohasi","область знаний","field of knowledge","Bu mening bilim soham.","Это моя область знаний.","This is my field of knowledge."],
+      ["taraqqiyot","прогресс","progress","Taraqqiyot davom etmoqda.","Прогресс продолжается.","Progress continues."],
+      ["izlanish","поиск/исследование","inquiry","Izlanish olib bordim.","Я вёл поиск.","I conducted an inquiry."],
+      ["faraz qilmoq","предполагать","to hypothesize","Men shunday faraz qildim.","Я так предположил.","I hypothesized this."],
+      ["ilmiy jamiyat","научное сообщество","scientific community","Ilmiy jamiyatga taqdim etdim.","Я представил научному сообществу.","I presented it to the scientific community."],
+      ["amaliy foyda","практическая польза","practical benefit","Amaliy foyda keltirdi.","Это принесло практическую пользу.","It brought practical benefit."]
+    ],
+    story: {
+      title: "Путь учёного",
+      pairsRu: [
+        "С юности меня интересовала наука, потому что каждое новое открытие меняет наше понимание мира. Я всегда мечтал стать учёным.",
+        "В университете я научился проводить исследования и выдвигать гипотезы. Прежде чем сделать вывод, нужно провести эксперимент и собрать доказательства.",
+        "Однажды моя команда сделала небольшое, но важное открытие в своей области знаний. Мы долго анализировали результат, прежде чем поделиться им с научным сообществом.",
+        "Меня восхищает, как новые технологии влияют на прогресс общества. Каждое исследование, даже небольшое, может принести практическую пользу.",
+        "Наука учит меня предполагать, сомневаться и искать доказательства. Именно поиск истины делает эту профессию такой увлекательной."
+      ],
+      pairsUz: [
+        "Yoshligimdan fan meni qiziqtirardi, chunki har bir yangi kashfiyot dunyoni tushunishimizni o'zgartiradi. Men doim olim bo'lishni orzu qilardim.",
+        "Universitetda tadqiqot olib borish va gipoteza ilgari surishni o'rgandim. Xulosa chiqarishdan oldin tajriba o'tkazish va dalillar to'plash kerak.",
+        "Bir marta jamoamiz o'z bilim sohasida kichik, ammo muhim kashfiyot qildi. Natijani ilmiy jamiyat bilan bo'lishishdan oldin uzoq vaqt tahlil qildik.",
+        "Yangi texnologiyalar jamiyat taraqqiyotiga qanday ta'sir qilishi meni hayratga soladi. Har bir tadqiqot, hatto kichigi ham, amaliy foyda keltirishi mumkin.",
+        "Fan menga faraz qilishni, shubhalanishni va dalil izlashni o'rgatadi. Aynan haqiqatni izlash bu kasbni shunchalik qiziqarli qiladi."
+      ]
+    },
+    questions: [
+      "Muallif yoshligidan nimani orzu qilgan?",
+      "Universitetda u nimani o'rgangan?",
+      "Jamoasi qanday kashfiyot qilgan?",
+      "Muallifni nima hayratga soladi?",
+      "Fan muallifga nimani o'rgatadi?"
+    ]
+  },
+
+  xarakter: {
+    title: "Xarakter va fazilatlar",
+    words: [
+      ["xarakter","характер","character","Uning xarakteri qat'iy.","У него твёрдый характер.","He has a firm character."],
+      ["mas'uliyatli","ответственный","responsible","U mas'uliyatli inson.","Он ответственный человек.","He is a responsible person."],
+      ["samimiy","искренний","sincere","U samimiy inson.","Он искренний человек.","He is a sincere person."],
+      ["qat'iyatli","решительный","determined","U qat'iyatli inson.","Он решительный человек.","He is a determined person."],
+      ["kamtar","скромный","modest","U juda kamtar.","Он очень скромный.","He is very modest."],
+      ["saxiy","щедрый","generous","U saxiy inson.","Он щедрый человек.","He is a generous person."],
+      ["sabrli","терпеливый","patient","U sabrli inson.","Он терпеливый человек.","He is a patient person."],
+      ["jasur","смелый","brave","U jasur inson.","Он смелый человек.","He is a brave person."],
+      ["e'tiborli","внимательный","attentive","U e'tiborli inson.","Он внимательный человек.","He is an attentive person."],
+      ["halol","честный","honest","U halol inson.","Он честный человек.","He is an honest person."],
+      ["mehribon","добрый","kind","U mehribon inson.","Он добрый человек.","He is a kind person."],
+      ["o'ziga ishongan","уверенный в себе","self-confident","U o'ziga ishongan.","Он уверен в себе.","He is self-confident."],
+      ["tirishqoq","трудолюбивый","hardworking","U tirishqoq inson.","Он трудолюбивый человек.","He is a hardworking person."],
+      ["fazilat","качество (черта)","trait/virtue","Bu yaxshi fazilat.","Это хорошее качество.","This is a good trait."],
+      ["shaxsiyat","личность","personality","U kuchli shaxsiyat.","Он сильная личность.","He is a strong personality."]
+    ],
+    story: {
+      title: "Сила характера",
+      pairsRu: [
+        "Я всегда считал, что характер человека проявляется не в словах, а в поступках. Настоящую личность видно в трудных ситуациях.",
+        "Мой дедушка был очень скромным и честным человеком. Он никогда не хвастался своими достижениями, хотя был по-настоящему щедрым.",
+        "Я стараюсь быть ответственным и внимательным к людям вокруг меня. Терпеливый и добрый человек умеет находить общий язык с каждым.",
+        "В сложных ситуациях важно оставаться решительным и смелым. Уверенный в себе человек не боится принимать самостоятельные решения.",
+        "Со временем я понял, что трудолюбие и искренность — главные качества, которые формируют сильную личность. Хороший характер строится годами."
+      ],
+      pairsUz: [
+        "Men doim inson xarakteri so'zda emas, ish-harakatda namoyon bo'ladi deb hisoblardim. Haqiqiy shaxsiyat qiyin vaziyatlarda ko'rinadi.",
+        "Buvam juda kamtar va halol inson edi. U hech qachon o'z yutuqlari bilan maqtanmasdi, garchi haqiqatan ham saxiy bo'lsa ham.",
+        "Men atrofimdagi odamlarga mas'uliyatli va e'tiborli bo'lishga harakat qilaman. Sabrli va mehribon inson har kim bilan umumiy til topa oladi.",
+        "Murakkab vaziyatlarda qat'iyatli va jasur bo'lib qolish muhim. O'ziga ishongan inson mustaqil qaror qabul qilishdan qo'rqmaydi.",
+        "Vaqt o'tishi bilan tushundimki, tirishqoqlik va samimiylik — kuchli shaxsiyatni shakllantiradigan asosiy fazilatlar. Yaxshi xarakter yillar davomida shakllanadi."
+      ]
+    },
+    questions: [
+      "Muallifning fikricha, inson xarakteri qayerda namoyon bo'ladi?",
+      "Buvasi qanday inson bo'lgan?",
+      "Muallif atrofidagilarga qanday bo'lishga harakat qiladi?",
+      "Murakkab vaziyatlarda nima muhim?",
+      "Muallifning fikricha, kuchli shaxsiyatni nima shakllantiradi?"
+    ]
+  },
+
+  ozrivoj: {
+    title: "O'zini o'zi rivojlantirish",
+    words: [
+      ["o'zini rivojlantirmoq","развивать себя","to develop oneself","O'zimni rivojlantiraman.","Я развиваю себя.","I develop myself."],
+      ["maqsad qo'ymoq","ставить цель","to set a goal","Maqsad qo'ydim.","Я поставил цель.","I set a goal."],
+      ["odat hosil qilmoq","формировать привычку","to form a habit","Yangi odat hosil qildim.","Я сформировал новую привычку.","I formed a new habit."],
+      ["o'z-o'zini tahlil qilmoq","анализировать себя","to self-analyze","O'zimni tahlil qildim.","Я проанализировал себя.","I analyzed myself."],
+      ["qiyinchiliklarni yengish","преодоление трудностей","overcoming difficulties","Qiyinchiliklarni yengdim.","Я преодолел трудности.","I overcame difficulties."],
+      ["o'sish","рост","growth","Shaxsiy o'sish muhim.","Личностный рост важен.","Personal growth is important."],
+      ["yangi ko'nikma egallamoq","осваивать новый навык","to acquire a new skill","Yangi ko'nikma egalladim.","Я освоил новый навык.","I acquired a new skill."],
+      ["matonat","стойкость","resilience","Matonat ko'rsatdim.","Я проявил стойкость.","I showed resilience."],
+      ["o'zgarishga tayyor bo'lmoq","быть готовым к переменам","to be ready for change","O'zgarishga tayyorman.","Я готов к переменам.","I am ready for change."],
+      ["intizom","дисциплина","discipline","Intizomli bo'ldim.","Я стал дисциплинированным.","I became disciplined."],
+      ["ilhom olmoq","черпать вдохновение","to draw inspiration","Ilhom oldim.","Я почерпнул вдохновение.","I drew inspiration."],
+      ["cheklovlarni yengib o'tmoq","преодолевать ограничения","to overcome limitations","Cheklovlarni yengib o'tdim.","Я преодолел ограничения.","I overcame limitations."],
+      ["shaxsiy o'sish","личностный рост","personal growth","Shaxsiy o'sishga intilaman.","Я стремлюсь к личностному росту.","I strive for personal growth."],
+      ["sabot","упорство","persistence","Sabot ko'rsatdim.","Я проявил упорство.","I showed persistence."],
+      ["o'ziga ishonch","уверенность в себе","self-confidence","O'ziga ishonchim ortdi.","Моя уверенность в себе возросла.","My self-confidence grew."]
+    ],
+    story: {
+      title: "Дорога к лучшей версии себя",
+      pairsRu: [
+        "Несколько лет назад я решил серьёзно заняться собственным развитием, потому что чувствовал, что топчусь на месте. Я начал ставить конкретные цели.",
+        "Сначала было трудно сформировать новые привычки: не хватало дисциплины, и я часто сдавался. Но постепенно упорство начало приносить результат.",
+        "Я научился анализировать себя и честно признавать ошибки. Это помогло мне быстрее преодолевать трудности и расти как личность.",
+        "Стойкость и готовность к переменам оказались важнее таланта. Каждый новый навык требовал терпения, но приносил чувство настоящего роста.",
+        "Сейчас я черпаю вдохновение в маленьких победах над собой. Личностный рост — это не конечная точка, а постоянный путь."
+      ],
+      pairsUz: [
+        "Bir necha yil oldin o'zimni jiddiy rivojlantirishga qaror qildim, chunki bir joyda turib qolganimni his qilardim. Aniq maqsadlar qo'ya boshladim.",
+        "Avvaliga yangi odatlarni hosil qilish qiyin edi: intizom yetishmasdi va tez-tez taslim bo'lardim. Ammo asta-sekin sabot natija bera boshladi.",
+        "O'z-o'zimni tahlil qilishni va xatolarni halol tan olishni o'rgandim. Bu qiyinchiliklarni tezroq yengib o'tishimga va shaxs sifatida o'sishimga yordam berdi.",
+        "Matonat va o'zgarishga tayyorlik iste'doddan ko'ra muhimroq bo'lib chiqdi. Har bir yangi ko'nikma sabr talab qilardi, lekin haqiqiy o'sish hissini olib kelardi.",
+        "Hozir men o'zim ustidan qozongan kichik g'alabalardan ilhom olaman. Shaxsiy o'sish — yakuniy nuqta emas, balki doimiy yo'l."
+      ]
+    },
+    questions: [
+      "Muallif nima uchun o'zini rivojlantirishga qaror qilgan?",
+      "Avvaliga unga nima qiyin bo'lgan?",
+      "O'z-o'zini tahlil qilish unga nimaga yordam bergan?",
+      "Matonat va o'zgarishga tayyorlik haqida nima deyilgan?",
+      "Muallif hozir nimadan ilhom oladi?"
+    ]
+  },
+
+  hayvonlar: {
+    title: "Hayvonlar",
+    words: [
+      ["uy hayvoni","домашнее животное","pet","Menda uy hayvoni bor.","У меня есть домашнее животное.","I have a pet."],
+      ["g'amxo'rlik qilmoq","заботиться","to take care","Unga g'amxo'rlik qilaman.","Я забочусь о нём.","I take care of it."],
+      ["sadoqat","преданность","devotion","Uning sadoqati katta.","Его преданность велика.","Its devotion is great."],
+      ["boqmoq","кормить","to feed","Uni har kuni boqaman.","Я кормлю его каждый день.","I feed it every day."],
+      ["mas'uliyat his qilmoq","чувствовать ответственность","to feel responsibility","Mas'uliyat his qilaman.","Я чувствую ответственность.","I feel responsibility."],
+      ["hayvon bilan bog'lanish","привязанность к животному","attachment to an animal","Kuchli bog'lanish bor.","Есть сильная привязанность.","There is a strong attachment."],
+      ["tabiiy instinkt","природный инстинкт","natural instinct","Tabiiy instinkt kuchli.","Природный инстинкт силён.","The natural instinct is strong."],
+      ["hayvonlarni himoya qilish","защита животных","protection of animals","Hayvonlarni himoya qilamiz.","Мы защищаем животных.","We protect animals."],
+      ["tarbiyalamoq","воспитывать","to train","Itni tarbiyaladim.","Я воспитал собаку.","I trained the dog."],
+      ["sog'lig'ini kuzatmoq","следить за здоровьем","to monitor health","Sog'lig'ini kuzataman.","Я слежу за его здоровьем.","I monitor its health."],
+      ["o'yin o'ynamoq","играть","to play","Mushuk bilan o'ynadim.","Я играл с кошкой.","I played with the cat."],
+      ["e'tibor bermoq","уделять внимание","to pay attention","Unga e'tibor beraman.","Я уделяю ему внимание.","I pay attention to it."],
+      ["shafqat","сострадание","compassion","Shafqat ko'rsatdim.","Я проявил сострадание.","I showed compassion."],
+      ["hayvonot bog'i","зоопарк","zoo","Hayvonot bog'iga bordim.","Я пошёл в зоопарк.","I went to the zoo."],
+      ["tirik jonzot","живое существо","living creature","Har bir tirik jonzot muhim.","Каждое живое существо важно.","Every living creature matters."]
+    ],
+    story: {
+      title: "Верные друзья",
+      pairsRu: [
+        "В детстве у меня появился первый домашний питомец, и с тех пор я узнал, что значит настоящая ответственность. Уход за животным требует много времени.",
+        "Каждый день я кормлю его и слежу за здоровьем. Со временем между нами появилась крепкая привязанность.",
+        "Я поражаюсь, как животные проявляют преданность и природные инстинкты. Иногда кажется, что они понимают наши чувства лучше, чем некоторые люди.",
+        "Недавно я посетил зоопарк и подумал о том, как важна защита животных. Каждое живое существо заслуживает сострадания и уважения.",
+        "Забота о питомце научила меня быть терпеливым и внимательным. Теперь я стараюсь уделять больше внимания всем живым существам вокруг."
+      ],
+      pairsUz: [
+        "Bolaligimda birinchi uy hayvonim paydo bo'ldi va shundan beri haqiqiy mas'uliyat nimani anglatishini bildim. Hayvonga g'amxo'rlik qilish ko'p vaqt talab qiladi.",
+        "Har kuni uni boqaman va sog'lig'ini kuzataman. Vaqt o'tishi bilan bizning o'rtamizda mustahkam bog'lanish paydo bo'ldi.",
+        "Hayvonlar qanday sadoqat va tabiiy instinktlarni namoyon qilishidan hayratga tushaman. Ba'zan ular bizning tuyg'ularimizni ba'zi odamlardan ko'ra yaxshiroq tushunayotgandek tuyuladi.",
+        "Yaqinda hayvonot bog'iga bordim va hayvonlarni himoya qilish qanchalik muhimligi haqida o'yladim. Har bir tirik jonzot shafqat va hurmatga loyiq.",
+        "Uy hayvoniga g'amxo'rlik qilish meni sabrli va e'tiborli bo'lishga o'rgatdi. Endi atrofimdagi barcha tirik jonzotlarga ko'proq e'tibor berishga harakat qilaman."
+      ]
+    },
+    questions: [
+      "Muallif bolaligida nimani tushungan?",
+      "U har kuni nima qiladi?",
+      "Muallifni hayvonlarda nima hayratga soladi?",
+      "Hayvonot bog'iga borganida u nima haqida o'ylagan?",
+      "Uy hayvoniga g'amxo'rlik qilish muallifga nimani o'rgatgan?"
+    ]
+  },
+
+  kelajak: {
+    title: "Kelajak rejalari",
+    words: [
+      ["kelajak","будущее","future","Kelajak haqida o'ylayman.","Я думаю о будущем.","I think about the future."],
+      ["reja tuzmoq","составлять план","to make a plan","Reja tuzdim.","Я составил план.","I made a plan."],
+      ["maqsadga erishish","достижение цели","achieving a goal","Maqsadga erishdim.","Я достиг цели.","I achieved the goal."],
+      ["orzu qilmoq","мечтать","to dream","Katta narsalar haqida orzu qilaman.","Я мечтаю о большом.","I dream big."],
+      ["imkoniyatlardan foydalanmoq","использовать возможности","to use opportunities","Imkoniyatdan foydalandim.","Я использовал возможность.","I used the opportunity."],
+      ["qadam tashlamoq","делать шаг","to take a step","Birinchi qadamni tashladim.","Я сделал первый шаг.","I took the first step."],
+      ["muvaffaqiyatga umid qilmoq","надеяться на успех","to hope for success","Muvaffaqiyatga umid qilaman.","Я надеюсь на успех.","I hope for success."],
+      ["o'zgarish kutmoq","ожидать перемен","to expect change","O'zgarish kutyapman.","Я ожидаю перемен.","I am expecting change."],
+      ["ishonch bilan qadam bosmoq","уверенно шагать","to step confidently","Ishonch bilan qadam bosdim.","Я уверенно шагнул.","I stepped confidently."],
+      ["yangi bosqich","новый этап","new stage","Yangi bosqichga o'tdim.","Я перешёл на новый этап.","I moved to a new stage."],
+      ["imkoniyat yaratmoq","создавать возможность","to create an opportunity","Imkoniyat yaratdim.","Я создал возможность.","I created an opportunity."],
+      ["kelajakka tayyorgarlik","подготовка к будущему","preparation for the future","Kelajakka tayyorgarlik ko'ryapman.","Я готовлюсь к будущему.","I am preparing for the future."],
+      ["rivojlanish yo'li","путь развития","path of development","Rivojlanish yo'lidaman.","Я на пути развития.","I am on the path of development."],
+      ["uzoq muddatli reja","долгосрочный план","long-term plan","Uzoq muddatli reja tuzdim.","Я составил долгосрочный план.","I made a long-term plan."],
+      ["yangi bosqichga o'tmoq","переходить на новый этап","to move to a new stage","Yangi bosqichga o'tdim.","Я перешёл на новый этап.","I moved to a new stage."]
+    ],
+    story: {
+      title: "Взгляд в будущее",
+      pairsRu: [
+        "Каждый год в начале января я составляю план на будущее, потому что хочу двигаться вперёд осознанно, а не случайно.",
+        "Раньше я просто мечтал о больших переменах, но не делал конкретных шагов. Со временем я понял, что нужна подготовка к будущему, а не только мечты.",
+        "Сейчас я стараюсь использовать любые возможности для роста и уверенно шагать к своим целям. Долгосрочный план помогает мне не сбиваться с пути.",
+        "Иногда путь развития кажется трудным, но каждый новый этап приносит ценный опыт. Я надеюсь на успех, потому что верю в свою работу.",
+        "Я стараюсь создавать возможности сам, а не просто ждать перемен. Будущее строится сегодня, маленькими шагами."
+      ],
+      pairsUz: [
+        "Har yili yanvar boshida kelajak uchun reja tuzaman, chunki tasodifan emas, ongli ravishda oldinga siljishni istayman.",
+        "Ilgari shunchaki katta o'zgarishlar haqida orzu qilardim, lekin aniq qadam tashlamasdim. Vaqt o'tishi bilan shunchaki orzu emas, kelajakka tayyorgarlik kerakligini tushundim.",
+        "Hozir har qanday o'sish imkoniyatidan foydalanishga va maqsadlarim sari ishonch bilan qadam bosishga harakat qilaman. Uzoq muddatli reja yo'ldan adashmasligimga yordam beradi.",
+        "Ba'zan rivojlanish yo'li qiyin ko'rinadi, lekin har bir yangi bosqich qimmatli tajriba olib keladi. Men muvaffaqiyatga umid qilaman, chunki o'z ishimga ishonaman.",
+        "O'zim imkoniyat yaratishga harakat qilaman, shunchaki o'zgarishni kutib o'tirmayman. Kelajak bugun, kichik qadamlar bilan quriladi."
+      ]
+    },
+    questions: [
+      "Muallif har yili nima qiladi?",
+      "Ilgari uning kelajakka yondashuvi qanday edi?",
+      "Hozir u nimaga harakat qiladi?",
+      "Rivojlanish yo'li haqida nima deyilgan?",
+      "Muallifning fikricha, kelajak qanday quriladi?"
+    ]
+  }
+
+};
+
+const EXERCISES = [
+  "Я читаю книгу о ______ (путешествие).",
+  "Мы говорим с ______ (учитель).",
+  "Она гордится своим ______ (достижение).",
+  "Я думаю о ______ (будущее).",
+  "Он работает в ______ (компания).",
+  "Мы идём к ______ (врач).",
+  "Она интересуется ______ (история).",
+  "Я доволен своей ______ (работа).",
+  "Мы живём рядом с ______ (парк).",
+  "Он заботится о ______ (семья).",
+  "Я вижу ______ (новый студент).",
+  "Мы встретили ______ (старый друг).",
+  "Она помогает ______ (мама).",
+  "Они говорят о ______ (новый проект).",
+  "Я пишу письмо ______ (брат).",
+  "Мы гордимся ______ (сын).",
+  "Он живёт возле ______ (река).",
+  "Она мечтает о ______ (путешествие).",
+  "Я разговариваю с ______ (директор).",
+  "Они работают над ______ (задача).",
+  "Я вижу ______ (интересная книга).",
+  "Мы думаем о ______ (экзамен).",
+  "Она благодарит ______ (учитель).",
+  "Он играет с ______ (ребёнок).",
+  "Я иду к ______ (друг).",
+  "Мы читаем о ______ (известный учёный).",
+  "Она довольна ______ (результат).",
+  "Я интересуюсь ______ (русский язык).",
+  "Они гордятся ______ (достижение).",
+  "Он говорит о ______ (будущая профессия)."
+];
+
+const themeKeys = Object.keys(THEMES);
+const select = document.getElementById('themeSelect');
+themeKeys.forEach(k => {
+  const opt = document.createElement('option');
+  opt.value = k; opt.textContent = THEMES[k].title;
+  select.appendChild(opt);
+});
+
+function dayIndex(){
+  const d = new Date();
+  const start = new Date(d.getFullYear(), 0, 0);
+  const diff = d - start;
+  const oneDay = 1000*60*60*24;
+  return Math.floor(diff/oneDay);
+}
+
+function render(key){
+  const t = THEMES[key];
+  select.value = key;
+  document.getElementById('lessonTitle').textContent = t.title;
+  document.getElementById('lessonMeta').textContent = t.words.length + " ta yangi so'z · Har bir so'zni bosib ochib ko'ring";
+
+  const wordsList = document.getElementById('wordsList');
+  wordsList.innerHTML = '';
+  t.words.forEach((w, idx) => {
+    const [uz, ru, en, exUz, exRu, exEn] = w;
+    const card = document.createElement('div');
+    card.className = 'word-card';
+    card.innerHTML = `
+      <div class="word-head"><span class="idx">${idx+1}.</span><span class="uz">${uz}</span></div>
+      <div class="lang-row" data-lang="ru"><span class="lab" style="color:var(--ru)">RU</span><span class="val hidden">bosib ko'rish uchun tegining</span></div>
+      <div class="lang-row" data-lang="en"><span class="lab" style="color:var(--en)">EN</span><span class="val hidden">bosib ko'rish uchun tegining</span></div>
+      <div class="ex uzex">${exUz}</div>
+    `;
+    const ruRow = card.querySelector('[data-lang="ru"]');
+    const enRow = card.querySelector('[data-lang="en"]');
+    let ruShown = false, enShown = false;
+    ruRow.addEventListener('click', () => {
+      ruShown = !ruShown;
+      const val = ruRow.querySelector('.val');
+      if(ruShown){
+        val.textContent = ru; val.classList.remove('hidden');
+        if(!card.querySelector('.ex.ruex')){
+          const exDiv = document.createElement('div');
+          exDiv.className = 'ex ruex'; exDiv.textContent = exRu;
+          ruRow.insertAdjacentElement('afterend', exDiv);
+        }
+      } else {
+        val.textContent = "bosib ko'rish uchun tegining"; val.classList.add('hidden');
+        const exDiv = card.querySelector('.ex.ruex');
+        if(exDiv) exDiv.remove();
+      }
+    });
+    enRow.addEventListener('click', () => {
+      enShown = !enShown;
+      const val = enRow.querySelector('.val');
+      if(enShown){
+        val.textContent = en; val.classList.remove('hidden');
+        if(!card.querySelector('.ex.enex')){
+          const exDiv = document.createElement('div');
+          exDiv.className = 'ex enex'; exDiv.textContent = exEn;
+          enRow.insertAdjacentElement('afterend', exDiv);
+        }
+      } else {
+        val.textContent = "bosib ko'rish uchun tegining"; val.classList.add('hidden');
+        const exDiv = card.querySelector('.ex.enex');
+        if(exDiv) exDiv.remove();
+      }
+    });
+    wordsList.appendChild(card);
+  });
+
+  document.getElementById('storyTitle').textContent = t.story.title;
+  const storyParas = document.getElementById('storyParas');
+  storyParas.innerHTML = '';
+  t.story.pairsRu.forEach((ru, i) => {
+    const div = document.createElement('div');
+    div.className = 'para';
+    div.innerHTML = `<p class="ru">${ru}</p><p class="uz">${t.story.pairsUz[i]}</p>`;
+    storyParas.appendChild(div);
+  });
+
+  const qList = document.getElementById('questionsList');
+  qList.innerHTML = '';
+  t.questions.forEach(q => {
+    const li = document.createElement('li');
+    li.textContent = q;
+    qList.appendChild(li);
+  });
+
+  document.getElementById('dayBadge').textContent = new Date().toLocaleDateString('uz-UZ', {day:'numeric', month:'long', year:'numeric'});
+}
+
+function renderExercises(){
+  const excList = document.getElementById('excList');
+  excList.innerHTML = '';
+  EXERCISES.forEach((e, i) => {
+    const div = document.createElement('div');
+    div.className = 'exline';
+    div.innerHTML = `<span class="exnum">${i+1}.</span><span>${e}</span>`;
+    excList.appendChild(div);
+  });
+}
+
+function pickTodayTheme(){
+  const idx = dayIndex() % themeKeys.length;
+  return themeKeys[idx];
+}
+
+let currentKey = pickTodayTheme();
+render(currentKey);
+renderExercises();
+
+document.getElementById('newBtn').addEventListener('click', () => {
+  let next;
+  do { next = themeKeys[Math.floor(Math.random()*themeKeys.length)]; } while(next === currentKey && themeKeys.length > 1);
+  currentKey = next;
+  render(currentKey);
+});
+
+select.addEventListener('change', (e) => {
+  currentKey = e.target.value;
+  render(currentKey);
+});
+</script>
+</body>
+</html>
